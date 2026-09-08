@@ -1,0 +1,308 @@
+<title>Open Job Ontology</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<style>
+:root{
+  --ground:#F4F6F8; --surface:#FFFFFF; --surface-2:#EDF0F3; --line:#D6DBE2;
+  --ink:#171B26; --ink-2:#3C4353; --muted:#66707F;
+  --accent:#0E6B6B; --accent-ink:#0A5252; --accent-soft:#D8ECEA;
+  --ok:#2E7D4F; --ok-soft:#DCEFE3; --warn:#B4711A; --warn-soft:#F7E9D3; --ext:#5F4BB6; --ext-soft:#E6E1F7;
+  --shadow:0 1px 2px rgba(23,27,38,.06), 0 8px 24px -12px rgba(23,27,38,.18);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#0F1218; --surface:#171B23; --surface-2:#1F242E; --line:#2C323E;
+    --ink:#E6E9EF; --ink-2:#C2C8D3; --muted:#8F98A8;
+    --accent:#4FB3B0; --accent-ink:#7CCFCB; --accent-soft:#163837;
+    --ok:#6CC08F; --ok-soft:#173424; --warn:#E0A455; --warn-soft:#3A2A14; --ext:#A697E6; --ext-soft:#2A2444;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#0F1218; --surface:#171B23; --surface-2:#1F242E; --line:#2C323E;
+  --ink:#E6E9EF; --ink-2:#C2C8D3; --muted:#8F98A8;
+  --accent:#4FB3B0; --accent-ink:#7CCFCB; --accent-soft:#163837;
+  --ok:#6CC08F; --ok-soft:#173424; --warn:#E0A455; --warn-soft:#3A2A14; --ext:#A697E6; --ext-soft:#2A2444;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:"IBM Plex Sans","Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+code,.mono{font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9em}
+a{color:var(--accent-ink);text-decoration:none;border-bottom:1px solid transparent}
+a:hover{border-bottom-color:currentColor}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0;line-height:1.25}
+h2{font-size:1.5rem;font-weight:600;letter-spacing:-.01em}
+h3{font-size:1.05rem;font-weight:600}
+p{margin:0}
+.eyebrow{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.prose{max-width:68ch}
+
+/* masthead */
+.mast{border-bottom:1px solid var(--line);background:var(--surface)}
+.mast .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:60px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:600;letter-spacing:-.01em}
+.brand .mark{width:26px;height:26px;border-radius:7px;background:var(--accent);position:relative}
+.brand .mark::before,.brand .mark::after{content:"";position:absolute;background:var(--surface);border-radius:2px}
+.brand .mark::before{left:6px;top:6px;width:6px;height:6px}
+.brand .mark::after{left:13px;top:13px;width:7px;height:7px}
+.brand small{color:var(--muted);font-weight:500;font-family:"IBM Plex Mono",monospace;font-size:.75rem;margin-left:4px}
+nav.top{display:flex;gap:4px;flex-wrap:wrap}
+nav.top a{padding:6px 10px;border-radius:6px;font-size:.88rem;color:var(--ink-2);border:0}
+nav.top a:hover{background:var(--surface-2);color:var(--ink)}
+
+/* hero */
+.hero{padding:56px 0 40px}
+.hero h1{font-size:clamp(1.9rem,3.6vw,2.8rem);font-weight:700;letter-spacing:-.02em;max-width:22ch}
+.hero .lede{margin-top:16px;font-size:1.08rem;color:var(--ink-2);max-width:62ch}
+.hero .meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:.85rem;color:var(--muted)}
+.hero .meta b{color:var(--ink);font-weight:600}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font-size:.8rem;font-weight:500;border:1px solid var(--line);background:var(--surface);color:var(--ink-2)}
+.chip .dot{width:8px;height:8px;border-radius:50%}
+.chip.A .dot{background:var(--ok)} .chip.W .dot{background:var(--warn)} .chip.X .dot{background:var(--ext)}
+
+section{padding:40px 0;border-top:1px solid var(--line)}
+section header{display:flex;align-items:baseline;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+section header p{color:var(--muted);max-width:60ch}
+
+/* stack diagram */
+.stack{display:grid;grid-template-columns:72px 1fr 150px 90px;gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface);box-shadow:var(--shadow)}
+.stack > div{padding:12px 16px;border-bottom:1px solid var(--line);display:flex;align-items:center;min-height:52px}
+.stack > div:nth-last-child(-n+4){border-bottom:0}
+.stack .lv{font-family:"IBM Plex Mono",monospace;font-weight:500;color:var(--accent-ink);background:var(--surface-2);justify-content:center}
+.stack .nm b{display:block}
+.stack .nm small{color:var(--muted)}
+.stack .src{font-family:"IBM Plex Mono",monospace;font-size:.8rem;color:var(--ink-2)}
+.stack .pub{justify-content:center;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.stack .pub.open{color:var(--ok)} .stack .pub.priv{color:var(--warn)}
+.stack .head{background:var(--surface-2);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;min-height:38px}
+@media (max-width:700px){.stack{grid-template-columns:56px 1fr 80px}.stack .src{display:none}.stack > div:nth-last-child(-n+4){border-bottom:1px solid var(--line)}}
+
+/* coverage grid */
+.cov{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.cov .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.cov .card .t{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.cov .card .t b{font-weight:600}
+.cov .card .t code{color:var(--muted);font-size:.75rem}
+.bar{display:flex;height:10px;border-radius:5px;overflow:hidden;background:var(--surface-2)}
+.bar i{display:block;height:100%}
+.bar .A{background:var(--ok)} .bar .W{background:var(--warn)} .bar .X{background:var(--ext)}
+.cov .nums{display:flex;gap:14px;font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.cov .nums b{color:var(--ink);font-weight:600}
+.cov .verdict{font-size:.85rem;color:var(--ink-2)}
+
+/* explorer */
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.toolbar select,.toolbar input{font:inherit;font-size:.9rem;padding:7px 10px;border:1px solid var(--line);border-radius:7px;background:var(--surface);color:var(--ink)}
+.toolbar input{min-width:220px;flex:1}
+.toolbar .count{font-size:.85rem;color:var(--muted);margin-left:auto;font-variant-numeric:tabular-nums}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:7px;overflow:hidden;background:var(--surface)}
+.seg button{font:inherit;font-size:.85rem;padding:7px 12px;border:0;background:transparent;color:var(--ink-2);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent-ink);font-weight:600}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;font-size:.88rem}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{position:sticky;top:0;background:var(--surface-2);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td .en{display:block;color:var(--muted);font-size:.78rem}
+td .lv{font-family:"IBM Plex Mono",monospace;white-space:nowrap;font-size:.82rem}
+td .anchor{font-family:"IBM Plex Mono",monospace;font-size:.78rem;color:var(--ink-2);display:block}
+td .anchor small{color:var(--muted);font-family:inherit}
+.tag{display:inline-block;padding:2px 8px;border-radius:5px;font-size:.75rem;font-weight:600;white-space:nowrap}
+.tag.A{background:var(--ok-soft);color:var(--ok)} .tag.W{background:var(--warn-soft);color:var(--warn)} .tag.X{background:var(--ext-soft);color:var(--ext)}
+.fnhead td{background:var(--surface-2);font-weight:600;color:var(--ink-2);font-size:.8rem;letter-spacing:.04em}
+.empty{padding:32px;text-align:center;color:var(--muted)}
+
+/* ext skills */
+.ext{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.ext .s{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:baseline}
+.ext .s code{color:var(--ext);font-size:.72rem}
+.ext .s b{font-weight:500}
+.ext .s small{grid-column:2;color:var(--muted);font-size:.76rem}
+
+/* repo tree & cards */
+.two{display:grid;grid-template-columns:1.1fr 1fr;gap:28px}
+@media (max-width:820px){.two{grid-template-columns:1fr}}
+pre.tree{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-family:"IBM Plex Mono",monospace;font-size:.82rem;line-height:1.7;overflow-x:auto;color:var(--ink-2)}
+pre.tree b{color:var(--ink);font-weight:500}
+pre.tree i{color:var(--muted);font-style:normal}
+.steps{display:flex;flex-direction:column;gap:12px}
+.steps .st{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start}
+.steps .n{width:28px;height:28px;border-radius:50%;background:var(--accent-soft);color:var(--accent-ink);font-family:"IBM Plex Mono",monospace;font-size:.8rem;font-weight:500;display:flex;align-items:center;justify-content:center}
+.steps b{display:block;font-weight:600}
+.steps p{color:var(--ink-2);font-size:.9rem}
+
+.verify table{font-size:.84rem}
+.lic{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.lic .l{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 14px;font-size:.86rem}
+.lic .l b{display:block;font-weight:600;margin-bottom:4px}
+.lic .l span{color:var(--muted)}
+footer{padding:36px 0 56px;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+</style>
+
+<div class="mast"><div class="wrap">
+  <div class="brand"><span class="mark" aria-hidden="true"></span>Open Job Ontology <small id="ver"></small></div>
+  <nav class="top" aria-label="页面导航">
+    <a href="#stack">分层结构</a><a href="#coverage">覆盖率</a><a href="#roles">Role 浏览</a><a href="#ext">扩展技能</a><a href="#repo">仓库与用法</a><a href="#verify">核验</a><a href="#license">许可</a>
+  </nav>
+</div></div>
+
+<div class="hero"><div class="wrap">
+  <p class="eyebrow">Headhunter-grade job ontology · 开源标准框架</p>
+  <h1>用公开分类做骨架，用猎头数据填肉的岗位本体</h1>
+  <p class="lede">职业层以 ESCO 为主键，通过欧盟官方 ESCO–O*NET crosswalk 挂接 O*NET 内容模型的维度打分；岗位层（Role）和职位实例层由猎头自建。本页展示 v0.2 覆盖的 7 个试点行业、<span id="n-roles"></span> 个 Role 和 <span id="n-ext"></span> 个自建技能节点，以及每个节点在公开体系里的覆盖状态。</p>
+  <div class="meta">
+    <span>上游 <b>ESCO v1.2.1</b> · <b>O*NET 30.3</b></span>
+    <span>许可 <b>CC BY 4.0</b></span>
+    <span>构建 <b id="built"></b></span>
+  </div>
+  <div class="chips">
+    <span class="chip A"><i class="dot"></i>可挂 · ESCO/O*NET 有直接节点</span>
+    <span class="chip W"><i class="dot"></i>弱挂 · 只能挂上位或近似节点</span>
+    <span class="chip X"><i class="dot"></i>自建 · 公开体系无节点，ext 命名空间</span>
+  </div>
+</div></div>
+
+<section id="stack"><div class="wrap">
+  <header><h2>六层结构</h2><p>前四层可开源，后两层是猎头资产：字段定义开源，数据私有。</p></header>
+  <div class="stack">
+    <div class="head">层</div><div class="head">名称</div><div class="head">主键来源</div><div class="head">开放</div>
+    <div class="lv">L0</div><div class="nm"><b>行业 Industry</b><small>NACE Rev.2 / GB/T 4754 做映射，内部用行业代码</small></div><div class="src">NACE · GB/T</div><div class="pub open">开源</div>
+    <div class="lv">L1</div><div class="nm"><b>职能域 Function</b><small>行业内部的组织切分，如 Research / Engineering / Risk &amp; Compliance</small></div><div class="src">自定义</div><div class="pub open">开源</div>
+    <div class="lv">L2</div><div class="nm"><b>职业 Occupation</b><small>ESCO occupation URI 为主键；挂 ISCO-08、O*NET-SOC、大典 2022 编码</small></div><div class="src">ESCO · O*NET</div><div class="pub open">开源</div>
+    <div class="lv">L3</div><div class="nm"><b>技能 Skill</b><small>ESCO skill URI 为主键；缺失的用 <code>ext:</code> 命名空间自建并标注上位节点</small></div><div class="src">ESCO · ext:</div><div class="pub open">开源</div>
+    <div class="lv">L4</div><div class="nm"><b>岗位 Role</b><small>职业 × 层级 × 行业；含 title 变体、技能权重、隐性要求、薪酬带宽</small></div><div class="src">猎头自建</div><div class="pub priv">字段开源</div>
+    <div class="lv">L5</div><div class="nm"><b>职位实例 Position / JD</b><small>某客户某时点的具体 JD 及成单结果，是校准 L4 权重的唯一来源</small></div><div class="src">猎头自建</div><div class="pub priv">私有</div>
+  </div>
+</div></section>
+
+<section id="coverage"><div class="wrap">
+  <header><h2>七个试点行业的覆盖率</h2><p>覆盖率越低，说明该行业越依赖猎头自建数据，也越是公开体系的空白。</p></header>
+  <div class="cov" id="cov"></div>
+</div></section>
+
+<section id="roles"><div class="wrap">
+  <header><h2>Role 浏览</h2><p>按行业、覆盖状态筛选，或搜索中英文岗位名和 title 变体。层级：IC1–IC5 个人贡献者，M1–M4 管理线，C 高管。</p></header>
+  <div class="toolbar">
+    <select id="f-ind" aria-label="行业"></select>
+    <div class="seg" role="group" aria-label="覆盖状态">
+      <button data-cov="" aria-pressed="true">全部</button><button data-cov="A" aria-pressed="false">可挂</button><button data-cov="W" aria-pressed="false">弱挂</button><button data-cov="X" aria-pressed="false">自建</button>
+    </div>
+    <input id="f-q" type="search" placeholder="搜索岗位、title 变体、技能…" aria-label="搜索">
+    <span class="count" id="count"></span>
+  </div>
+  <div class="tablewrap"><table id="tbl">
+    <thead><tr><th>role_id</th><th>Role</th><th>层级</th><th>title 变体</th><th>ESCO 锚点</th><th>O*NET 锚点</th><th>覆盖</th><th>差异化技能</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+</div></section>
+
+<section id="ext"><div class="wrap">
+  <header><h2>自建技能节点</h2><p>ESCO 里搜不到的技能，按行业前缀放进 <code>ext:</code> 命名空间，并标注可挂靠的上位概念，方便日后 ESCO 更新时回收。</p></header>
+  <div class="ext" id="extlist"></div>
+</div></section>
+
+<section id="repo"><div class="wrap">
+  <header><h2>仓库结构与用法</h2><p>单一数据源是 <code>scripts/build.py</code> 里的 Python 字面量，CSV、JSON、行业文档和本页都由它生成。</p></header>
+  <div class="two">
+    <pre class="tree"><b>open-job-ontology/</b>
+├── README.md                 <i>项目说明（中英）</i>
+├── LICENSE                   <i>CC BY 4.0</i>
+├── ATTRIBUTION.md            <i>上游署名要求</i>
+├── CONTRIBUTING.md           <i>贡献与治理规则</i>
+├── CHANGELOG.md
+├── index.html                <i>本页（GitHub Pages）</i>
+├── <b>docs/</b>
+│   ├── framework.md          <i>v0 框架：分层、字段、构建步骤</i>
+│   └── industries/*.md       <i>7 个行业的 Role 与锚点表（生成）</i>
+├── <b>schema/</b>
+│   └── ontology.schema.json  <i>JSON Schema：Occupation / Skill / Role / Position</i>
+├── <b>data/</b>
+│   ├── industries.csv · levels.csv
+│   ├── roles.csv             <i>L4 Role 清单（生成）</i>
+│   ├── ext_skills.csv        <i>ext: 技能节点（生成）</i>
+│   ├── verified_anchors.csv  <i>已核验的 ESCO/O*NET 编码</i>
+│   └── ontology.json         <i>全量打包（生成）</i>
+├── <b>scripts/</b>
+│   ├── build.py              <i>单一数据源 → 全部产物</i>
+│   └── load_upstream.py      <i>下载 ESCO/O*NET 并建本地表（骨架）</i>
+└── <b>site/</b>
+    └── index.template.html</pre>
+    <div class="steps">
+      <div class="st"><span class="n">1</span><div><b>克隆并构建</b><p><code>python3 scripts/build.py</code> 重新生成所有 CSV / JSON / 文档 / 页面。不需要第三方依赖。</p></div></div>
+      <div class="st"><span class="n">2</span><div><b>加载上游数据</b><p>用 <code>scripts/load_upstream.py</code> 下载 ESCO v1.2.1 CSV 和 O*NET 30.x 数据库，把 Role 表里的锚点 join 到 ESCO URI 和 O*NET 元素打分。</p></div></div>
+      <div class="st"><span class="n">3</span><div><b>私有层落地</b><p>按 <code>schema/ontology.schema.json</code> 的 Role / Position 定义建自己的表，填 title 变体、技能权重、薪酬带宽和成单结果——这部分不进公开仓库。</p></div></div>
+      <div class="st"><span class="n">4</span><div><b>贡献回来</b><p>新增行业或 Role 只改 <code>build.py</code> 的数据段并附核验证据（ESCO API 查询或 O*NET 页面），见 CONTRIBUTING.md。</p></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="verify" class="verify"><div class="wrap">
+  <header><h2>核验记录</h2><p>表中每条都在构建日通过 ESCO API 或 O*NET 官网页面确认；未列出的 O*NET 编码为常见对应关系，加载数据库后应二次核对。</p></header>
+  <div class="tablewrap"><table><thead><tr><th>来源</th><th>编码</th><th>标签 / 结果</th><th>证据</th></tr></thead><tbody id="vtb"></tbody></table></div>
+</div></section>
+
+<section id="license"><div class="wrap">
+  <header><h2>许可与署名</h2><p>本框架与上游同为 CC BY 4.0，可商用；署名要求见 ATTRIBUTION.md。</p></header>
+  <div class="lic">
+    <div class="l"><b>O*NET 30.3 Database</b><span>USDOL/ETA · CC BY 4.0 · 署名须含版本号</span></div>
+    <div class="l"><b>ESCO v1.2.1</b><span>European Commission · CC BY 4.0（Europa 通用许可）</span></div>
+    <div class="l"><b>ESCO–O*NET crosswalk</b><span>随 ESCO 发布 · 同上</span></div>
+    <div class="l"><b>国家职业分类大典 2022</b><span>政府出版物，无明确开放许可 · 只引用编码，不复制文本</span></div>
+    <div class="l"><b>Open Job Ontology</b><span>本仓库 · CC BY 4.0</span></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><span>Open Job Ontology · 由 build.py 生成于 <span id="built2"></span></span><span>ESCO / O*NET 编码核验请以官方 API 为准</span></div></footer>
+
+<script id="onto" type="application/json">__ONTOLOGY_JSON__</script>
+<script>
+(function(){
+  const D = JSON.parse(document.getElementById('onto').textContent);
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s||'').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  $('#ver').textContent = 'v' + D.version; $('#built').textContent = D.build_date; $('#built2').textContent = D.build_date;
+  $('#n-roles').textContent = D.roles.length; $('#n-ext').textContent = D.ext_skills.length;
+
+  // coverage cards
+  const verdict = c => { const p = c.A / c.total; return p >= .6 ? '骨架基本可用，重点补行业专项技能' : p >= .35 ? '骨架需借邻近职业拼接，L4 大量自定义' : '公开体系接近空白，几乎全靠自建'; };
+  $('#cov').innerHTML = D.industries.map(i => `
+    <div class="card"><div class="t"><b>${esc(i.zh)}</b><code>${esc(i.code)}</code></div>
+      <div class="bar"><i class="A" style="width:${100*i.A/i.total}%"></i><i class="W" style="width:${100*i.W/i.total}%"></i><i class="X" style="width:${100*i.X/i.total}%"></i></div>
+      <div class="nums"><span><b>${i.total}</b> Role</span><span>可挂 <b>${i.A}</b></span><span>弱挂 <b>${i.W}</b></span><span>自建 <b>${i.X}</b></span></div>
+      <div class="verdict">${verdict(i)}</div></div>`).join('');
+
+  // explorer
+  const sel = $('#f-ind');
+  sel.innerHTML = '<option value="">全部行业</option>' + D.industries.map(i => `<option value="${i.code}">${esc(i.zh)}</option>`).join('');
+  let cov = '';
+  const anchor = s => { if(!s || s==='—') return '<span class="anchor"><small>—</small></span>'; const [c, ...t] = s.split(' · '); return `<span class="anchor">${esc(c)}${t.length?`<small> ${esc(t.join(' · '))}</small>`:''}</span>`; };
+  function render(){
+    const q = $('#f-q').value.trim().toLowerCase(), ind = sel.value;
+    const rows = D.roles.filter(r => (!ind || r.industry===ind) && (!cov || r.coverage===cov) &&
+      (!q || [r.name_zh,r.name_en,r.title_variants,r.ext_skills,r.function,r.role_id,r.esco,r.onet].join(' ').toLowerCase().includes(q)));
+    $('#count').textContent = rows.length + ' / ' + D.roles.length;
+    const tb = $('#tbl tbody'); let html = '', last = '';
+    for (const r of rows){
+      const key = r.industry_zh + ' · ' + r.function;
+      if (key !== last){ html += `<tr class="fnhead"><td colspan="8">${esc(key)}</td></tr>`; last = key; }
+      const lv = r.level_min===r.level_max ? r.level_min : r.level_min+'–'+r.level_max;
+      html += `<tr><td class="mono">${esc(r.role_id)}</td><td><b>${esc(r.name_zh)}</b><span class="en">${esc(r.name_en)}</span></td><td><span class="lv">${lv}</span></td><td>${esc(r.title_variants)}</td><td>${anchor(r.esco)}</td><td>${anchor(r.onet)}</td><td><span class="tag ${r.coverage}">${esc(r.coverage_zh)}</span></td><td>${esc(r.ext_skills)||'<span style="color:var(--muted)">—</span>'}</td></tr>`;
+    }
+    tb.innerHTML = html || '<tr><td colspan="8" class="empty">没有匹配的 Role</td></tr>';
+  }
+  sel.addEventListener('change', render); $('#f-q').addEventListener('input', render);
+  document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => { cov = b.dataset.cov; document.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x===b)); render(); }));
+  render();
+
+  // ext skills
+  $('#extlist').innerHTML = D.ext_skills.map(e => `<div class="s"><code>${esc(e.skill_id)}</code><b>${esc(e.skill_zh)}</b><small>${esc(e.skill_en)} · ${esc(e.skill_type)} · 上位：${esc(e.parent_hint)}</small></div>`).join('');
+
+  // verified
+  $('#vtb').innerHTML = D.verified_anchors.map(v => `<tr><td>${esc(v.source)}</td><td class="mono">${esc(v.code)}</td><td>${esc(v.label)}</td><td style="color:var(--muted)">${esc(v.evidence)}</td></tr>`).join('');
+})();
+</script>

@@ -1,0 +1,48 @@
+skill_id,namespace,skill_zh,skill_en,skill_type,industries,parent_hint
+ext:ai/001,ext:ai,大规模分布式训练,Large-scale distributed training,specialized,AI-LLM,ICT system architecture
+ext:ai/002,ext:ai,RLHF / 偏好优化,RLHF & preference optimisation,specialized,AI-LLM,machine learning
+ext:ai/003,ext:ai,模型评测与 benchmark 设计,Model evaluation & benchmark design,specialized,AI-LLM,data analysis
+ext:ai/004,ext:ai,推理优化 / 量化,Inference optimisation & quantisation,specialized,AI-LLM,software optimisation
+ext:ai/005,ext:ai,Prompt / Agent 工程,Prompt & agent engineering,specialized,AI-LLM;SAAS,—
+ext:ai/006,ext:ai,预训练数据治理,Pretraining data governance,specialized,AI-LLM,data quality
+ext:ai/007,ext:ai,AI 安全红队,AI red teaming,specialized,AI-LLM,ICT security testing
+ext:ai/008,ext:ai,生成式 AI 合规（中国备案 / EU AI Act）,Generative AI compliance,knowledge,AI-LLM;SAAS,regulatory compliance
+ext:data/009,ext:data,湖仓一体架构,Lakehouse architecture,specialized,BIGDATA,database design
+ext:data/010,ext:data,流处理与状态管理,Stream processing,specialized,BIGDATA,software development
+ext:data/011,ext:data,数据治理与元数据管理,Data governance & metadata,knowledge,BIGDATA;SAAS,information management
+ext:data/012,ext:data,向量化执行 / 查询优化,Vectorised execution & query optimisation,specialized,BIGDATA,database design
+ext:saas/013,ext:saas,多租户 SaaS 架构,Multi-tenant SaaS architecture,specialized,SAAS,software architecture
+ext:saas/014,ext:saas,客户成功与续费管理,Customer success & renewal management,specialized,SAAS,customer relationship management
+ext:saas/015,ext:saas,产品驱动增长 PLG,Product-led growth,knowledge,SAAS,marketing
+ext:saas/016,ext:saas,收入运营 RevOps,Revenue operations,specialized,SAAS,sales management
+ext:saas/017,ext:saas,SOC 2 / ISO 27001 合规,SOC 2 / ISO 27001 compliance,knowledge,SAAS,ICT security standards
+ext:web3/018,ext:web3,智能合约开发（Solidity / Move / Rust）,Smart contract development,specialized,WEB3-EX;WEB3-INFRA,software development
+ext:web3/019,ext:web3,智能合约审计与形式化验证,Smart contract auditing,specialized,WEB3-INFRA;WEB3-EX,ICT security testing
+ext:web3/020,ext:web3,多链节点运维与充提币,Multi-chain node operations,specialized,WEB3-EX;WEB3-INFRA,systems administration
+ext:web3/021,ext:web3,MPC / 门限签名 / 冷热钱包架构,MPC & custody architecture,specialized,WEB3-EX;WEB3-INFRA,cryptography
+ext:web3/022,ext:web3,零知识证明系统,Zero-knowledge proof systems,specialized,WEB3-INFRA,cryptography
+ext:web3/023,ext:web3,共识机制与 P2P 网络,Consensus & P2P networking,specialized,WEB3-INFRA,distributed systems
+ext:web3/024,ext:web3,撮合引擎与低延迟交易系统,Matching engine & low-latency trading,specialized,WEB3-EX;QUANT,software development
+ext:web3/025,ext:web3,永续合约机制（资金费率 / 强平 / ADL）,Perpetual futures mechanics,knowledge,WEB3-EX,financial products
+ext:web3/026,ext:web3,链上分析与交易溯源,On-chain analytics & tracing,specialized,WEB3-EX;WEB3-INFRA,AML
+ext:web3/027,ext:web3,FATF Travel Rule / VASP 合规,FATF Travel Rule & VASP compliance,knowledge,WEB3-EX,regulatory compliance
+ext:web3/028,ext:web3,多辖区加密牌照（MiCA / VATP / MPI / MSB）,Multi-jurisdiction crypto licensing,knowledge,WEB3-EX;WEB3-INFRA,regulatory compliance
+ext:web3/029,ext:web3,代币经济学与项目尽调,Tokenomics & project due diligence,knowledge,WEB3-EX;WEB3-INFRA;INVEST,financial analysis
+ext:web3/030,ext:web3,储备金证明与链上资金管理,Proof of reserves & on-chain treasury,specialized,WEB3-EX,treasury management
+ext:web3/031,ext:web3,加密资产会计与审计,Crypto asset accounting,knowledge,WEB3-EX;INVEST,accounting
+ext:web3/032,ext:web3,DeFi 协议机制（AMM / 借贷 / 清算）,DeFi protocol mechanics,specialized,WEB3-INFRA;WEB3-EX,financial products
+ext:web3/033,ext:web3,跨链与桥安全,Cross-chain & bridge security,specialized,WEB3-INFRA,ICT security
+ext:web3/034,ext:web3,DAO 治理与金库管理,DAO governance & treasury,knowledge,WEB3-INFRA,corporate governance
+ext:quant/035,ext:quant,因子研究与统计套利,Factor research & statistical arbitrage,specialized,QUANT,financial analysis
+ext:quant/036,ext:quant,市场微观结构与订单流,Market microstructure,knowledge,QUANT;WEB3-EX,financial markets
+ext:quant/037,ext:quant,回测框架与过拟合控制,Backtesting & overfitting control,specialized,QUANT,statistics
+ext:quant/038,ext:quant,低延迟系统（内核旁路 / FPGA）,Low-latency systems,specialized,QUANT;WEB3-EX,software optimisation
+ext:quant/039,ext:quant,交易成本分析 TCA 与算法执行,TCA & algorithmic execution,specialized,QUANT,financial trading
+ext:quant/040,ext:quant,组合风险（VaR / 压力测试）,Portfolio risk,specialized,QUANT;INVEST,risk management
+ext:quant/041,ext:quant,私募基金备案与交易合规,Private fund compliance,knowledge,QUANT;INVEST,regulatory compliance
+ext:invest/042,ext:invest,财务建模与估值,Financial modelling & valuation,specialized,INVEST;QUANT,financial analysis
+ext:invest/043,ext:invest,投资尽职调查,Investment due diligence,specialized,INVEST,financial analysis
+ext:invest/044,ext:invest,交易条款与法律文件（SPA / SHA / TS）,Deal terms & documentation,knowledge,INVEST,corporate law
+ext:invest/045,ext:invest,LP 募资与基金条款,LP fundraising & fund terms,knowledge,INVEST;QUANT,investment
+ext:invest/046,ext:invest,投后价值创造,Portfolio value creation,specialized,INVEST,business management
+ext:invest/047,ext:invest,退出路径（IPO / 并购 / S 交易）,Exit strategies,knowledge,INVEST,corporate finance

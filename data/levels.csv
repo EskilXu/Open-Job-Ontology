@@ -1,0 +1,11 @@
+code,zh,en,rank
+IC1,初级个人贡献者,Junior IC,1
+IC2,中级个人贡献者,Mid IC,2
+IC3,高级个人贡献者,Senior IC,3
+IC4,资深 / Staff,Staff IC,4
+IC5,首席 / Principal,Principal IC,5
+M1,组长 / Lead,Team Lead,3
+M2,经理,Manager,4
+M3,总监,Director,5
+M4,副总裁,VP,6
+C,高管 / CxO,C-level,7

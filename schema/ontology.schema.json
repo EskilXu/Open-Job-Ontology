@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/open-job-ontology/schema/ontology.schema.json",
+  "title": "Open Job Ontology v0.2",
+  "description": "Six-layer job ontology. L0-L3 are public (ESCO / O*NET anchored); L4 Role and L5 Position are private to the implementing firm — only their field definitions are published here.",
+  "type": "object",
+  "properties": {
+    "occupations": { "type": "array", "items": { "$ref": "#/$defs/Occupation" } },
+    "occupation_dimensions": { "type": "array", "items": { "$ref": "#/$defs/OccupationDimension" } },
+    "skills": { "type": "array", "items": { "$ref": "#/$defs/Skill" } },
+    "roles": { "type": "array", "items": { "$ref": "#/$defs/Role" } },
+    "positions": { "type": "array", "items": { "$ref": "#/$defs/Position" } }
+  },
+  "$defs": {
+    "Level": {
+      "type": "string",
+      "enum": ["IC1", "IC2", "IC3", "IC4", "IC5", "M1", "M2", "M3", "M4", "C"],
+      "description": "IC1-IC5 individual contributor; M1-M4 Lead→VP; C = C-level"
+    },
+    "Coverage": {
+      "type": "string",
+      "enum": ["A", "W", "X"],
+      "description": "A = anchored (direct ESCO/O*NET node), W = weak (parent or approximate node), X = extension (no public node)"
+    },
+    "Provenance": {
+      "type": "object",
+      "required": ["source", "source_version", "updated_at"],
+      "properties": {
+        "source": { "type": "string", "description": "ESCO | ONET | ext | firm" },
+        "source_version": { "type": "string", "description": "e.g. 'ESCO v1.2.1', 'O*NET 30.3'" },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+        "evidence": { "type": "string", "description": "URL or query used to verify the anchor" },
+        "updated_at": { "type": "string", "format": "date" }
+      }
+    },
+
+    "Occupation": {
+      "type": "object",
+      "description": "L2. Primary key is the ESCO occupation URI.",
+      "required": ["occ_id", "isco_code", "label_en", "provenance"],
+      "properties": {
+        "occ_id": { "type": "string", "format": "uri", "description": "http://data.europa.eu/esco/occupation/<uuid>" },
+        "esco_code": { "type": "string", "description": "ESCO occupation code, e.g. 2511.3" },
+        "isco_code": { "type": "string", "pattern": "^[0-9]{4}$" },
+        "onet_soc_codes": { "type": "array", "items": { "type": "string", "pattern": "^[0-9]{2}-[0-9]{4}\\.[0-9]{2}$" }, "description": "From the official ESCO–O*NET crosswalk; many-to-many" },
+        "cn_dictionary_code": { "type": "string", "description": "国家职业分类大典 2022 编码, optional" },
+        "label_en": { "type": "string" },
+        "label_zh": { "type": "string", "description": "Community translation — ESCO has no official Chinese" },
+        "alt_labels": { "type": "array", "items": { "type": "string" } },
+        "description": { "type": "string" },
+        "essential_skills": { "type": "array", "items": { "type": "string", "format": "uri" } },
+        "optional_skills": { "type": "array", "items": { "type": "string", "format": "uri" } },
+        "provenance": { "$ref": "#/$defs/Provenance" }
+      }
+    },
+
+    "OccupationDimension": {
+      "type": "object",
+      "description": "L2 extension. O*NET content-model score attached to an occupation via the crosswalk.",
+      "required": ["occ_id", "onet_soc_code", "element_id", "scale", "value"],
+      "properties": {
+        "occ_id": { "type": "string", "format": "uri" },
+        "onet_soc_code": { "type": "string" },
+        "domain": { "type": "string", "enum": ["Skills", "Knowledge", "Abilities", "Work Activities", "Work Context", "Interests", "Work Values"] },
+        "element_id": { "type": "string", "description": "O*NET element id, e.g. 2.B.1.a" },
+        "element_name": { "type": "string" },
+        "scale": { "type": "string", "enum": ["IM", "LV"], "description": "IM = Importance (1-5), LV = Level (0-7)" },
+        "value": { "type": "number" },
+        "source_version": { "type": "string" }
+      }
+    },
+
+    "Skill": {
+      "type": "object",
+      "description": "L3. Primary key is the ESCO skill URI, or an ext: id for skills ESCO lacks.",
+      "required": ["skill_id", "label_en", "skill_type", "provenance"],
+      "properties": {
+        "skill_id": { "type": "string", "description": "ESCO URI or 'ext:<industry>/<nnn>'" },
+        "skill_type": { "type": "string", "enum": ["skill", "knowledge", "language", "transversal", "specialized"] },
+        "reusability": { "type": "string", "enum": ["transversal", "cross-sector", "sector-specific", "occupation-specific"] },
+        "label_en": { "type": "string" },
+        "label_zh": { "type": "string" },
+        "alt_labels": { "type": "array", "items": { "type": "string" } },
+        "broader_skills": { "type": "array", "items": { "type": "string" } },
+        "onet_element_ids": { "type": "array", "items": { "type": "string" } },
+        "parent_hint": { "type": "string", "description": "For ext: skills — nearest ESCO concept to re-attach to when upstream catches up" },
+        "provenance": { "$ref": "#/$defs/Provenance" }
+      }
+    },
+
+    "Role": {
+      "type": "object",
+      "description": "L4. Firm-defined job role = occupation × level × industry. Field definitions are public; data is private except the public role list in data/roles.csv.",
+      "required": ["role_id", "industry", "function", "name_zh", "level_min", "level_max", "coverage", "owner", "updated_at"],
+      "properties": {
+        "role_id": { "type": "string", "pattern": "^R-[A-Z0-9-]+-[0-9]{3}$" },
+        "industry": { "type": "string", "description": "L0 code from data/industries.csv" },
+        "function": { "type": "string", "description": "L1 function domain" },
+        "name_zh": { "type": "string" },
+        "name_en": { "type": "string" },
+        "occ_id": { "type": "string", "description": "ESCO occupation URI; may be empty for coverage X" },
+        "esco_anchor": { "type": "string", "description": "'code · title' or '<isco4> (group)'" },
+        "onet_anchor": { "type": "string" },
+        "coverage": { "$ref": "#/$defs/Coverage" },
+        "level_min": { "$ref": "#/$defs/Level" },
+        "level_max": { "$ref": "#/$defs/Level" },
+        "title_variants": { "type": "array", "items": { "type": "string" }, "description": "Titles clients actually use; used for JD normalisation" },
+        "skill_weights": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["skill_id", "weight"],
+            "properties": {
+              "skill_id": { "type": "string" },
+              "type": { "type": "string", "enum": ["essential", "optional"] },
+              "weight": { "type": "number", "minimum": 0, "maximum": 1 }
+            }
+          },
+          "description": "Calibrated from placement outcomes (L5). PRIVATE."
+        },
+        "implicit_requirements": { "type": "array", "items": { "type": "string" }, "description": "Requirements not written in JDs but known to consultants. PRIVATE." },
+        "typical_source_companies": { "type": "array", "items": { "type": "string" }, "description": "PRIVATE." },
+        "typical_next_roles": { "type": "array", "items": { "type": "string" } },
+        "comp_band": {
+          "type": "object",
+          "description": "PRIVATE. Region is mandatory — Web3 and quant comp varies by jurisdiction.",
+          "required": ["currency", "region", "basis", "as_of"],
+          "properties": {
+            "currency": { "type": "string" },
+            "region": { "type": "string" },
+            "basis": { "type": "string", "enum": ["base", "total"] },
+            "p25": { "type": "number" }, "p50": { "type": "number" }, "p75": { "type": "number" },
+            "as_of": { "type": "string", "format": "date" }
+          }
+        },
+        "owner": { "type": "string", "description": "Maintainer id — governance requirement" },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+        "updated_at": { "type": "string", "format": "date" }
+      }
+    },
+
+    "Position": {
+      "type": "object",
+      "description": "L5. A concrete JD from a client at a point in time, plus its outcome. Entirely PRIVATE; contains personal data — comply with PIPL/GDPR.",
+      "required": ["position_id", "client_id", "role_id", "raw_jd", "opened_at"],
+      "properties": {
+        "position_id": { "type": "string" },
+        "client_id": { "type": "string" },
+        "role_id": { "type": "string" },
+        "raw_jd": { "type": "string" },
+        "region": { "type": "string" },
+        "extracted_skills": {
+          "type": "array",
+          "items": { "type": "object", "properties": { "skill_id": { "type": "string" }, "evidence_span": { "type": "string" }, "confidence": { "type": "number" } } }
+        },
+        "extracted_level": { "type": "object", "properties": { "level": { "$ref": "#/$defs/Level" }, "confidence": { "type": "number" } } },
+        "comp_offered": { "type": "object" },
+        "opened_at": { "type": "string", "format": "date" },
+        "closed_at": { "type": "string", "format": "date" },
+        "outcome": { "type": "string", "enum": ["placed", "lost", "withdrawn", "open"] },
+        "days_to_fill": { "type": "integer" },
+        "placed_candidate_profile": {
+          "type": "object",
+          "description": "De-identified. Source company type, years of experience, matched skills — never name or contact.",
+          "properties": {
+            "source_company_type": { "type": "string" },
+            "years_experience": { "type": "number" },
+            "matched_skills": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      }
+    }
+  }
+}
