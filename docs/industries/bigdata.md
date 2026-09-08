@@ -2,7 +2,7 @@
 
 > 行业代码 `BIGDATA` · 行业组：AI · 数据 · 软件 · NACE J62/J63 · GB/T 4754 I65
 >
-> Role 数 15：可挂 7 · 弱挂 8 · 自建 0
+> Role 数 15：可挂 9 · 弱挂 6 · 自建 0
 
 本文件由 `scripts/build.py` 生成，修改请改脚本中的数据，不要直接改本文件。
 
@@ -38,7 +38,7 @@
 
 | role_id | Role | 层级 | title 变体 | ESCO 锚点 | O\*NET 锚点 | 覆盖 | 差异化技能（ext） |
 |---|---|---|---|---|---|---|---|
-| `R-BIGDATA-008` | 数据分析师<br><small>Data Analyst</small> | IC1–IC4 | Data Analyst; 业务分析师 | 2511.3 | 15-2051.01 · Business Intelligence Analysts | 可挂 | SQL; 归因; 实验设计 |
+| `R-BIGDATA-008` | 数据分析师<br><small>Data Analyst</small> | IC1–IC4 | Data Analyst; 业务分析师 | 2511.2 · data analyst | 15-2051.01 · Business Intelligence Analysts | 可挂 | SQL; 归因; 实验设计 |
 | `R-BIGDATA-009` | BI / 商业智能<br><small>Business Intelligence</small> | IC2–M3 | BI Engineer; BI 负责人 | 2421.3 · business intelligence manager | 15-2051.01 | 可挂 | 语义层; 自助分析 |
 | `R-BIGDATA-010` | 数据科学家<br><small>Data Scientist</small> | IC2–IC5 | Data Scientist; 算法专家 | 2511.3 · data scientist | 15-2051.00 · Data Scientists | 可挂 | 因果推断; 预测建模 |
 
@@ -53,8 +53,8 @@
 
 | role_id | Role | 层级 | title 变体 | ESCO 锚点 | O\*NET 锚点 | 覆盖 | 差异化技能（ext） |
 |---|---|---|---|---|---|---|---|
-| `R-BIGDATA-013` | 数据产品经理<br><small>Data Product Manager</small> | IC2–M3 | Data PM; 数据平台产品 | — | 11-2021.00 | 弱挂 | 指标体系; 数据 API |
-| `R-BIGDATA-014` | 数据解决方案架构师<br><small>Data Solutions Architect</small> | IC2–IC4 | Solutions Architect; 售前架构 | 2434 (group) | 15-1299.08 | 弱挂 | POC; 迁移方案 |
+| `R-BIGDATA-013` | 数据产品经理<br><small>Data Product Manager</small> | IC2–M3 | Data PM; 数据平台产品 | 1330.6 · ICT product manager | 11-2021.00 | 可挂 | 指标体系; 数据 API |
+| `R-BIGDATA-014` | 数据解决方案架构师<br><small>Data Solutions Architect</small> | IC2–IC4 | Solutions Architect; 售前架构 | 2434.3 · ICT presales engineer | 15-1299.08 | 可挂 | POC; 迁移方案 |
 
 ### Leadership
 

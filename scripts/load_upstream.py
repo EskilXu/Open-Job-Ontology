@@ -22,7 +22,7 @@ SOURCES = {
         "https://esco.ec.europa.eu/en/use-esco/download",
     "ESCO–O*NET crosswalk (mapping table)":
         "https://esco.ec.europa.eu/en/about-esco/data-science-and-esco/crosswalk-between-esco-and-onet",
-    "O*NET 30.x Database (text / SQL)":
+    "O*NET 31.x Database (text / SQL)":
         "https://www.onetcenter.org/database.html",
 }
 

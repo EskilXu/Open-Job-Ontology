@@ -4,7 +4,7 @@
 An open job ontology for executive search: ESCO / O\*NET as the public skeleton, headhunter data as the private flesh.
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
-版本 0.2.0 · 上游 ESCO v1.2.1 · O\*NET 30.3 · 构建 2026-09-08
+版本 0.2.1 · 上游 ESCO v1.2.1 · O\*NET 31.0 · 构建 2026-09-08
 
 ---
 
@@ -21,15 +21,15 @@ An open job ontology for executive search: ESCO / O\*NET as the public skeleton,
 
 | 行业 | 代码 | Role | 可挂 | 弱挂 | 自建 |
 |---|---|---|---|---|---|
-| AI 大模型公司 | `AI-LLM` | 22 | 7 | 13 | 2 |
-| 大数据 / 数据平台公司 | `BIGDATA` | 15 | 7 | 8 | 0 |
-| 软件服务 SaaS 公司 | `SAAS` | 28 | 19 | 6 | 3 |
-| Web3 交易所 | `WEB3-EX` | 29 | 14 | 12 | 3 |
+| AI 大模型公司 | `AI-LLM` | 22 | 11 | 9 | 2 |
+| 大数据 / 数据平台公司 | `BIGDATA` | 15 | 9 | 6 | 0 |
+| 软件服务 SaaS 公司 | `SAAS` | 28 | 22 | 3 | 3 |
+| Web3 交易所 | `WEB3-EX` | 29 | 14 | 13 | 2 |
 | Web3 基础设施 / 协议 | `WEB3-INFRA` | 19 | 1 | 11 | 7 |
 | 量化金融机构 | `QUANT` | 15 | 9 | 6 | 0 |
 | 投资机构（VC / PE / 资管 / 投行） | `INVEST` | 15 | 9 | 6 | 0 |
 
-"可挂"指 ESCO 或 O\*NET 有直接对应节点；"弱挂"指只能挂上位或近似节点；"自建"指公开体系无节点。Web3 基础设施是压力测试：ESCO 里 blockchain / crypto 的职业和技能都是 0 条。
+"可挂"指 ESCO 或 O\*NET 有直接对应节点且职业描述覆盖该 Role 的核心工作；"弱挂"指只有上位组或近似节点，或有节点但核心工作不同（如 Web3 衍生品产品经理挂 ESCO product manager）；"自建"指公开体系无节点。Web3 基础设施是压力测试：ESCO 里 blockchain / crypto 的职业和技能都是 0 条。
 
 ## 快速开始
 
@@ -54,6 +54,7 @@ open-job-ontology/
 ├── index.html                说明页（GitHub Pages 直接可用）
 ├── docs/
 │   ├── framework.md          v0 框架：六层结构、字段规范、构建步骤、许可
+│   ├── review-log.md         三轮准确性复核记录
 │   └── industries/*.md       7 个行业的 Role 与锚点表（生成）
 ├── schema/
 │   └── ontology.schema.json  JSON Schema：Occupation / Skill / Role / Position
@@ -74,7 +75,7 @@ open-job-ontology/
 
 ## 怎么用到自己的系统里
 
-1. 用 `scripts/load_upstream.py` 拉 ESCO v1.2.1 CSV、O\*NET 30.x 数据库和 ESCO–O\*NET crosswalk，建三张源表。
+1. 用 `scripts/load_upstream.py` 拉 ESCO v1.2.1 CSV、O\*NET 31.x 数据库和 ESCO–O\*NET crosswalk，建三张源表。
 2. 把 `data/roles.csv` 里的 `esco` / `onet` 锚点 join 到源表，得到每个 Role 的 ESCO URI、O\*NET 元素打分和 ESCO essential / optional 技能。
 3. 按 `schema/ontology.schema.json` 的 `Role` 和 `Position` 定义建私有表，填 title 变体、技能权重、薪酬带宽、成单结果。
 4. 从历史 JD 抽取 title → 归一到 Role；用成单数据反算 `skill_weights`。

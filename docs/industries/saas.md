@@ -2,7 +2,7 @@
 
 > 行业代码 `SAAS` · 行业组：AI · 数据 · 软件 · NACE J62 · GB/T 4754 I65
 >
-> Role 数 28：可挂 19 · 弱挂 6 · 自建 3
+> Role 数 28：可挂 22 · 弱挂 3 · 自建 3
 
 本文件由 `scripts/build.py` 生成，修改请改脚本中的数据，不要直接改本文件。
 
@@ -28,7 +28,7 @@
 | `R-SAAS-005` | 测试开发 / QA<br><small>QA Engineer</small> | IC1–IC4 | SDET; 测试开发 | 2519 (group) · software and applications developers n.e.c. | 15-1253.00 · Software Quality Assurance Analysts and Testers | 可挂 | 自动化测试; 质量门禁 |
 | `R-SAAS-006` | DevOps / SRE<br><small>DevOps / SRE</small> | IC2–IC4 | DevOps; SRE; 平台工程 | 2522 (group) | 15-1244.00 | 弱挂 | IaC; K8s; SLO |
 | `R-SAAS-007` | 安全工程师<br><small>Security Engineer</small> | IC2–IC4 | Security Engineer; 应用安全 | 2529 (group) | 15-1212.00 | 可挂 | SOC2/ISO27001; 应用安全 |
-| `R-SAAS-008` | 架构师<br><small>Software Architect</small> | IC4–IC5 | Architect; 首席架构师 | 2511 (group) | 15-1299.08 · Computer Systems Engineers/Architects | 可挂 | 微服务; 演进式架构 |
+| `R-SAAS-008` | 架构师<br><small>Software Architect</small> | IC4–IC5 | Architect; 首席架构师 | 2512.2 · software architect | 15-1299.08 · Computer Systems Engineers/Architects | 可挂 | 微服务; 演进式架构 |
 | `R-SAAS-009` | 工程经理<br><small>Engineering Manager</small> | M1–M3 | EM; 研发经理 | 1330 (group) | 11-3021.00 | 可挂 |  |
 | `R-SAAS-010` | CTO / 研发负责人<br><small>CTO</small> | M4–C | CTO; VP Engineering | 1330 (group) | 11-3021.00 | 可挂 | 技术战略; 研发效能 |
 
@@ -36,9 +36,9 @@
 
 | role_id | Role | 层级 | title 变体 | ESCO 锚点 | O\*NET 锚点 | 覆盖 | 差异化技能（ext） |
 |---|---|---|---|---|---|---|---|
-| `R-SAAS-011` | 产品经理<br><small>Product Manager</small> | IC2–M3 | PM; 产品负责人 | — | 11-2021.00 | 弱挂 | PRD; 优先级; 数据驱动 |
-| `R-SAAS-012` | 产品设计师 / UX<br><small>Product Designer</small> | IC1–IC4 | UX Designer; 交互设计 | 2513 (group) · web and multimedia developers | 15-1255.00 · Web and Digital Interface Designers | 可挂 | 设计系统; 可用性测试 |
-| `R-SAAS-013` | 用户研究员<br><small>User Researcher</small> | IC2–IC4 | UX Researcher | 2431 (group) · advertising and marketing professionals | 13-1161.00 · Market Research Analysts | 弱挂 |  |
+| `R-SAAS-011` | 产品经理<br><small>Product Manager</small> | IC2–M3 | PM; 产品负责人 | 1330.6 · ICT product manager | 11-2021.00 | 可挂 | PRD; 优先级; 数据驱动 |
+| `R-SAAS-012` | 产品设计师 / UX<br><small>Product Designer</small> | IC1–IC4 | UX Designer; 交互设计 | 2513.3 · user interface designer | 15-1255.00 · Web and Digital Interface Designers | 可挂 | 设计系统; 可用性测试 |
+| `R-SAAS-013` | 用户研究员<br><small>User Researcher</small> | IC2–IC4 | UX Researcher | 2511.18 · user experience analyst | 13-1161.00 · Market Research Analysts | 可挂 | 可用性测试; 访谈 |
 | `R-SAAS-014` | 产品运营 / 增长<br><small>Growth</small> | IC2–M3 | Growth; 产品运营; PLG | — | — | 自建 | 激活/留存; 实验; PLG |
 
 ### Customer
@@ -53,7 +53,7 @@
 
 | role_id | Role | 层级 | title 变体 | ESCO 锚点 | O\*NET 锚点 | 覆盖 | 差异化技能（ext） |
 |---|---|---|---|---|---|---|---|
-| `R-SAAS-018` | 售前 / 解决方案<br><small>Solutions Engineer</small> | IC2–IC4 | SE; 售前顾问 | 2434 (group) · ICT sales professionals | 41-9031.00 · Sales Engineers | 弱挂 | POC; 竞品对比 |
+| `R-SAAS-018` | 售前 / 解决方案<br><small>Solutions Engineer</small> | IC2–IC4 | SE; 售前顾问 | 2434.3 · ICT presales engineer | 41-9031.00 · Sales Engineers | 可挂 | POC; 竞品对比 |
 | `R-SAAS-019` | SDR / BDR<br><small>Sales Development Rep</small> | IC1–IC2 | SDR; BDR; 商机开发 | 2434 (group) | 41-4012.00 · Sales Representatives | 可挂 |  |
 | `R-SAAS-020` | 客户经理 AE<br><small>Account Executive</small> | IC2–M3 | AE; 大客户经理 | 2434 (group) | 41-4011.00 | 可挂 | MEDDIC; 多线程 |
 | `R-SAAS-021` | 渠道 / 合作伙伴<br><small>Partnerships</small> | IC2–M3 | Channel; Partner Manager | 1221 (group) · sales and marketing managers | 11-2022.00 · Sales Managers | 弱挂 |  |

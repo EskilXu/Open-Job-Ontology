@@ -67,7 +67,7 @@ O\*NET 内容模型六大域，每域下元素按 Importance (1–5) 和 Level (
 
 暂不取：Work Context、Interests、Work Values（对猎头匹配贡献低）。
 
-字段：`{occ_id, element_id, scale (IM|LV), value, source_version: "O*NET 30.3"}`
+字段：`{occ_id, element_id, scale (IM|LV), value, source_version: "O*NET 31.0"}`
 
 ### 2.3 Skill（L3，来自 ESCO）
 
@@ -118,7 +118,7 @@ O\*NET 内容模型六大域，每域下元素按 Importance (1–5) 和 Level (
 
 | 周 | 动作 | 产出 |
 |---|---|---|
-| 1 | 下载 ESCO v1.2.1 CSV/RDF、O\*NET 30.x 数据库、ESCO–O\*NET crosswalk 表 | 三张源表入库 |
+| 1 | 下载 ESCO v1.2.1 CSV/RDF、O\*NET 31.x 数据库、ESCO–O\*NET crosswalk 表 | 三张源表入库 |
 | 1–2 | 以 ESCO occupation 为主键建 L2，join crosswalk 挂 O\*NET 码，join O\*NET 四域打分 | L2 + 维度表 |
 | 2 | 加载 ESCO skills 及 occupation–skill 关系（essential/optional） | L3 + 关系表 |
 | 2–3 | 选一个试点行业，圈出该行业相关 ESCO 职业（通常 30–80 个），人工翻译中文标签 + 别名 | 中文标签表 |
@@ -132,7 +132,7 @@ O\*NET 内容模型六大域，每域下元素按 Importance (1–5) 和 Level (
 
 | 数据 | 许可 | 要求 |
 |---|---|---|
-| O\*NET 30.x Database | CC BY 4.0 | 署名须含版本号，例："O\*NET 30.3 Database by USDOL/ETA, CC BY 4.0" |
+| O\*NET 31.x Database | CC BY 4.0 | 署名须含版本号，例："O\*NET 31.0 Database by USDOL/ETA, CC BY 4.0" |
 | ESCO v1.2.1 | CC BY 4.0（欧盟 Europa 内容通用许可） | 署名 European Commission |
 | ESCO–O\*NET crosswalk | 随 ESCO 发布 | 同上 |
 | 国家职业分类大典 | 政府出版物，未见明确开放许可 | 只用编码做映射，不复制描述文本 |

@@ -9,7 +9,7 @@ import csv, json, os, io
 from collections import OrderedDict, defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VERSION = "0.2.0"
+VERSION = "0.2.1"
 BUILD_DATE = "2026-09-08"
 
 # ---------------------------------------------------------------- levels
@@ -59,7 +59,7 @@ add(I,"Research","后训练 / RLHF 研究员","Post-training Research Scientist"
 add(I,"Research","多模态研究员","Multimodal Research Scientist","IC2","IC5","Multimodal RS; 视觉语言模型研究员","2511.10","15-1221.00","W","扩散模型; 跨模态对齐")
 add(I,"Research","评测 / Benchmark 研究员","Evaluation Researcher","IC2","IC4","Eval Lead; 模型评测负责人","2511.3 · data scientist","15-2051.00 · Data Scientists","W","评测集设计; 污染检测")
 add(I,"Research","研究工程师","Research Engineer","IC1","IC4","Research Engineer; 算法工程师","2511.10","15-1252.00 · Software Developers","A","训练框架; 实验平台")
-add(I,"Research","研究负责人","Head of Research","M2","M4","Head of Research; 研究院院长","1330 (group) · ICT service managers","11-9121.00 · Natural Sciences Managers","W","研究方向判断; 发表记录")
+add(I,"Research","研究负责人","Head of Research","M2","M4","Head of Research; 研究院院长","1223.2 · research and development manager","11-9121.00 · Natural Sciences Managers","A","研究方向判断; 发表记录")
 add(I,"Engineering","训练基建工程师","Training Infrastructure Engineer","IC2","IC5","Training Infra; 分布式训练工程师","2522 (group) · systems administrators","15-1244.00 · Network and Computer Systems Administrators","W","万卡集群; 通信优化; 容错")
 add(I,"Engineering","推理优化工程师","Inference Engineer","IC2","IC5","Inference Engineer; 推理加速","2512 (group) · software developers","15-1252.00","W","vLLM/TensorRT-LLM; 量化; KV cache")
 add(I,"Engineering","预训练数据工程师","Pretraining Data Engineer","IC2","IC4","Data Engineer; 数据管线","2511.3 · data scientist (alt: data engineer)","15-2051.00","A","去重; 质量过滤; 多语种")
@@ -68,12 +68,12 @@ add(I,"Engineering","AI 平台 / MLOps 工程师","ML Platform Engineer","IC2","
 add(I,"Engineering","应用工程师（Agent / RAG）","AI Application Engineer","IC1","IC4","AI Application Eng; Agent 工程师","2529.8 · knowledge engineer","15-1252.00","A","检索; 工具调用; 评测闭环")
 add(I,"Engineering","SRE / GPU 集群运维","SRE (GPU Cluster)","IC2","IC4","SRE; 集群运维","2522 (group)","15-1244.00","W","K8s; GPU 调度; 成本控制")
 add(I,"Engineering","工程负责人","Head of Engineering","M2","M4","Head of Engineering; VP Eng","1330 (group)","11-3021.00 · Computer and Information Systems Managers","A","训推一体架构; 算力预算")
-add(I,"Product","模型产品经理","Model Product Manager","IC2","M3","Model PM; API 产品负责人","2434 (group) · ICT sales professionals","11-2021.00 · Marketing Managers","W","能力 roadmap; 定价; 开发者体验")
-add(I,"Product","C 端 AI 产品经理","Consumer AI Product Manager","IC2","M3","Consumer PM","—","11-2021.00","W","增长; 留存; 多模态交互")
+add(I,"Product","模型产品经理","Model Product Manager","IC2","M3","Model PM; API 产品负责人","1330.6 · ICT product manager","11-2021.00 · Marketing Managers","A","能力 roadmap; 定价; 开发者体验")
+add(I,"Product","C 端 AI 产品经理","Consumer AI Product Manager","IC2","M3","Consumer PM","1223.1 · product manager","11-2021.00","A","增长; 留存; 多模态交互")
 add(I,"Product","开发者关系","Developer Relations","IC2","M2","DevRel; Developer Advocate","—","—","X","技术内容; 社区; SDK 反馈")
-add(I,"Go-to-Market","企业解决方案架构师","Solutions Architect","IC2","IC4","Solutions Architect; FDE","2434 (group)","15-1299.08 · Computer Systems Engineers/Architects","W","私有化部署; 微调交付")
+add(I,"Go-to-Market","企业解决方案架构师","Solutions Architect","IC2","IC4","Solutions Architect; FDE","2434.3 · ICT presales engineer","15-1299.08 · Computer Systems Engineers/Architects","A","私有化部署; 微调交付")
 add(I,"Go-to-Market","企业销售","Enterprise Account Executive","IC2","M3","Enterprise AE; 大客户销售","2434 (group)","41-4011.00 · Sales Representatives, Technical and Scientific","A","算力/Token 计费模式")
-add(I,"Safety & Policy","AI 安全 / 红队","AI Safety & Red Team","IC2","IC4","Red Team; Safety Researcher","2529 (group) · ICT security specialists","15-1299.05 · Information Security Engineers","W","越狱测试; 有害内容评测")
+add(I,"Safety & Policy","AI 安全 / 红队","AI Safety & Red Team","IC2","IC4","Red Team; Safety Researcher","2529 (group) · database and network professionals n.e.c. (ESCO 将 ICT 安全类职业置于此组)","15-1299.05 · Information Security Engineers","W","越狱测试; 有害内容评测")
 add(I,"Safety & Policy","政策与合规","AI Policy & Compliance","IC3","M3","Policy Lead; AI 合规","2619.10 · regulatory affairs manager","13-1041.00 · Compliance Officers","A","生成式 AI 备案; 数据出境; EU AI Act")
 add(I,"Corporate","算力采购","Compute Procurement","IC3","M2","Compute Procurement","3323 (group) · buyers","13-1023.00 · Purchasing Agents","A","GPU 供应链; 云合同谈判")
 
@@ -86,13 +86,13 @@ add(I,"Platform Engineering","实时计算 / 流处理工程师","Streaming Engi
 add(I,"Platform Engineering","机器学习平台工程师","ML Platform Engineer","IC2","IC4","ML Platform; 特征平台","2511.10 · ICT intelligent systems designer","15-2051.00","W","特征存储; 在线推理; A/B")
 add(I,"Data Engineering","数据仓库工程师","Data Warehouse Engineer","IC1","IC4","数仓工程师; DW Engineer","2521 (group)","15-1243.00","A","维度建模; 分层; 血缘")
 add(I,"Data Engineering","数据工程师 / ETL","Data Engineer","IC1","IC4","Data Engineer; ETL 工程师","2511.3 · data scientist (alt: data engineer)","15-2051.00","A","Spark; Airflow; 数据质量")
-add(I,"Analytics","数据分析师","Data Analyst","IC1","IC4","Data Analyst; 业务分析师","2511.3","15-2051.01 · Business Intelligence Analysts","A","SQL; 归因; 实验设计")
+add(I,"Analytics","数据分析师","Data Analyst","IC1","IC4","Data Analyst; 业务分析师","2511.2 · data analyst","15-2051.01 · Business Intelligence Analysts","A","SQL; 归因; 实验设计")
 add(I,"Analytics","BI / 商业智能","Business Intelligence","IC2","M3","BI Engineer; BI 负责人","2421.3 · business intelligence manager","15-2051.01","A","语义层; 自助分析")
 add(I,"Analytics","数据科学家","Data Scientist","IC2","IC5","Data Scientist; 算法专家","2511.3 · data scientist","15-2051.00 · Data Scientists","A","因果推断; 预测建模")
 add(I,"Governance","数据治理 / 数据资产","Data Governance","IC3","M3","Data Governance Lead; 数据资产管理","1330.1.1 · ICT information and knowledge manager","11-3021.00","W","主数据; 数据标准; 数据目录")
 add(I,"Governance","数据安全 / 隐私合规","Data Security & Privacy","IC3","M3","Data Security; 隐私合规","2529 (group)","15-1212.00 · Information Security Analysts","A","脱敏; 分级分类; PIPL/GDPR")
-add(I,"Product & GTM","数据产品经理","Data Product Manager","IC2","M3","Data PM; 数据平台产品","—","11-2021.00","W","指标体系; 数据 API")
-add(I,"Product & GTM","数据解决方案架构师","Data Solutions Architect","IC2","IC4","Solutions Architect; 售前架构","2434 (group)","15-1299.08","W","POC; 迁移方案")
+add(I,"Product & GTM","数据产品经理","Data Product Manager","IC2","M3","Data PM; 数据平台产品","1330.6 · ICT product manager","11-2021.00","A","指标体系; 数据 API")
+add(I,"Product & GTM","数据解决方案架构师","Data Solutions Architect","IC2","IC4","Solutions Architect; 售前架构","2434.3 · ICT presales engineer","15-1299.08","A","POC; 迁移方案")
 add(I,"Leadership","数据业务负责人 / CDO","Chief Data Officer","M3","C","CDO; 数据中台负责人","1330 (group)","11-3021.00","W","数据战略; 组织数据文化")
 
 # ======== SAAS ========
@@ -104,17 +104,17 @@ add(I,"Engineering","移动端工程师","Mobile Engineer","IC1","IC4","iOS/Andr
 add(I,"Engineering","测试开发 / QA","QA Engineer","IC1","IC4","SDET; 测试开发","2519 (group) · software and applications developers n.e.c.","15-1253.00 · Software Quality Assurance Analysts and Testers","A","自动化测试; 质量门禁")
 add(I,"Engineering","DevOps / SRE","DevOps / SRE","IC2","IC4","DevOps; SRE; 平台工程","2522 (group)","15-1244.00","W","IaC; K8s; SLO")
 add(I,"Engineering","安全工程师","Security Engineer","IC2","IC4","Security Engineer; 应用安全","2529 (group)","15-1212.00","A","SOC2/ISO27001; 应用安全")
-add(I,"Engineering","架构师","Software Architect","IC4","IC5","Architect; 首席架构师","2511 (group)","15-1299.08 · Computer Systems Engineers/Architects","A","微服务; 演进式架构")
+add(I,"Engineering","架构师","Software Architect","IC4","IC5","Architect; 首席架构师","2512.2 · software architect","15-1299.08 · Computer Systems Engineers/Architects","A","微服务; 演进式架构")
 add(I,"Engineering","工程经理","Engineering Manager","M1","M3","EM; 研发经理","1330 (group)","11-3021.00","A","")
 add(I,"Engineering","CTO / 研发负责人","CTO","M4","C","CTO; VP Engineering","1330 (group)","11-3021.00","A","技术战略; 研发效能")
-add(I,"Product & Design","产品经理","Product Manager","IC2","M3","PM; 产品负责人","—","11-2021.00","W","PRD; 优先级; 数据驱动")
-add(I,"Product & Design","产品设计师 / UX","Product Designer","IC1","IC4","UX Designer; 交互设计","2513 (group) · web and multimedia developers","15-1255.00 · Web and Digital Interface Designers","A","设计系统; 可用性测试")
-add(I,"Product & Design","用户研究员","User Researcher","IC2","IC4","UX Researcher","2431 (group) · advertising and marketing professionals","13-1161.00 · Market Research Analysts","W","")
+add(I,"Product & Design","产品经理","Product Manager","IC2","M3","PM; 产品负责人","1330.6 · ICT product manager","11-2021.00","A","PRD; 优先级; 数据驱动")
+add(I,"Product & Design","产品设计师 / UX","Product Designer","IC1","IC4","UX Designer; 交互设计","2513.3 · user interface designer","15-1255.00 · Web and Digital Interface Designers","A","设计系统; 可用性测试")
+add(I,"Product & Design","用户研究员","User Researcher","IC2","IC4","UX Researcher","2511.18 · user experience analyst","13-1161.00 · Market Research Analysts","A","可用性测试; 访谈")
 add(I,"Product & Design","产品运营 / 增长","Growth","IC2","M3","Growth; 产品运营; PLG","—","—","X","激活/留存; 实验; PLG")
 add(I,"Customer","客户成功经理","Customer Success Manager","IC1","M3","CSM; 客户成功","—","—","X","续费; NRR; 健康度")
 add(I,"Customer","实施 / 交付顾问","Implementation Consultant","IC1","M2","Implementation; 交付顾问","2511 (group) · systems analysts","15-1211.00 · Computer Systems Analysts","W","上线交付; 配置; 培训")
 add(I,"Customer","技术支持","Technical Support","IC1","M2","Support Engineer; 技术支持","3512 (group) · ICT user support technicians","15-1232.00 · Computer User Support Specialists","A","")
-add(I,"Sales","售前 / 解决方案","Solutions Engineer","IC2","IC4","SE; 售前顾问","2434 (group) · ICT sales professionals","41-9031.00 · Sales Engineers","W","POC; 竞品对比")
+add(I,"Sales","售前 / 解决方案","Solutions Engineer","IC2","IC4","SE; 售前顾问","2434.3 · ICT presales engineer","41-9031.00 · Sales Engineers","A","POC; 竞品对比")
 add(I,"Sales","SDR / BDR","Sales Development Rep","IC1","IC2","SDR; BDR; 商机开发","2434 (group)","41-4012.00 · Sales Representatives","A","")
 add(I,"Sales","客户经理 AE","Account Executive","IC2","M3","AE; 大客户经理","2434 (group)","41-4011.00","A","MEDDIC; 多线程")
 add(I,"Sales","渠道 / 合作伙伴","Partnerships","IC2","M3","Channel; Partner Manager","1221 (group) · sales and marketing managers","11-2022.00 · Sales Managers","W","")
@@ -148,9 +148,9 @@ add(I,"Risk & Compliance","KYC 运营","KYC Operations","IC1","M2","KYC Ops; 身
 add(I,"Risk & Compliance","合规负责人 / MLRO","Head of Compliance","M2","C","Head of Compliance; MLRO; CCO","2619.10 · regulatory affairs manager","13-1041.00","A","FATF Travel Rule; 多辖区牌照")
 add(I,"Risk & Compliance","牌照与监管事务","Licensing & Regulatory Affairs","IC3","M3","Licensing Lead; Regulatory Affairs","2619.10","13-1041.00","A","VASP/MiCA/VATP/MSB")
 add(I,"Risk & Compliance","法务","Legal Counsel","IC2","C","Legal Counsel; GC","2611 (group) · lawyers","23-1011.00","A","代币证券属性; 跨境执法")
-add(I,"Product","合约 / 衍生品产品经理","Derivatives Product Manager","IC2","M3","Futures PM","—","11-2021.00","W","合约机制; 风险参数")
-add(I,"Product","现货 / 理财产品经理","Spot & Earn Product Manager","IC2","M3","Spot PM; Earn PM","—","11-2021.00","W","收益产品结构")
-add(I,"Product","Web3 钱包 / DeFi 产品经理","Wallet & DeFi Product Manager","IC2","M3","Wallet PM; DeFi PM","—","—","X","链上交互; Gas; 跨链")
+add(I,"Product","合约 / 衍生品产品经理","Derivatives Product Manager","IC2","M3","Futures PM","1223.1 · product manager","11-2021.00","W","合约机制; 风险参数")
+add(I,"Product","现货 / 理财产品经理","Spot & Earn Product Manager","IC2","M3","Spot PM; Earn PM","1223.1 · product manager","11-2021.00","W","收益产品结构")
+add(I,"Product","Web3 钱包 / DeFi 产品经理","Wallet & DeFi Product Manager","IC2","M3","Wallet PM; DeFi PM","1223.1 · product manager","—","W","链上交互; Gas; 跨链")
 add(I,"Growth","上币 / Listing 负责人","Listing Manager","IC3","M3","Listing Manager; 上币负责人","—","—","X","项目尽调; 代币经济; 法律审查")
 add(I,"Growth","机构业务 BD","Institutional BD","IC2","M3","Institutional BD; VIP","2431/1221 (group)","11-2022.00","A","机构接入; OTC; 大宗")
 add(I,"Growth","区域市场负责人","Country Manager","M2","M4","Country Manager; 区域负责人","1221 (group)","11-2022.00","W","本地牌照; 本地渠道")
@@ -166,7 +166,7 @@ add(I,"Research","代币经济设计","Tokenomics Designer","IC3","IC5","Tokenom
 add(I,"Engineering","核心协议 / 共识工程师","Core Protocol Engineer","IC2","IC5","Core Dev; Consensus Eng","—","15-1299.07 · Blockchain Engineers","W","Rust/Go; P2P; 状态机")
 add(I,"Engineering","ZK 电路 / 证明系统工程师","ZK Engineer","IC2","IC5","ZK Engineer; Circuit Dev","—","15-1299.07","X","Circom/Halo2; 证明系统; 递归证明")
 add(I,"Engineering","智能合约工程师","Smart Contract Engineer","IC2","IC4","Solidity Dev; 合约开发","—","15-1299.07","W","Solidity/Move/Rust; 升级模式; Gas 优化")
-add(I,"Engineering","智能合约审计师","Smart Contract Auditor","IC2","IC5","Auditor; 安全研究员","2529 (group) · ICT security specialists","15-1212.00","W","形式化验证; 漏洞模式; 审计报告")
+add(I,"Engineering","智能合约审计师","Smart Contract Auditor","IC2","IC5","Auditor; 安全研究员","2529 (group) · database and network professionals n.e.c. (ESCO 将 ICT 安全类职业置于此组)","15-1212.00","W","形式化验证; 漏洞模式; 审计报告")
 add(I,"Engineering","DeFi 协议工程师","DeFi Protocol Engineer","IC2","IC4","DeFi Dev","—","15-1299.07","X","AMM; 借贷; 清算机制")
 add(I,"Engineering","跨链 / 桥工程师","Cross-chain Engineer","IC2","IC4","Bridge Eng; 跨链开发","—","15-1299.07","X","轻客户端; 消息传递; 桥安全")
 add(I,"Engineering","节点 / 验证者运维","Node & Validator Ops","IC1","IC4","Node Ops; Validator; DevOps","2522 (group)","15-1244.00","W","多链节点; 监控; 密钥管理")
@@ -281,10 +281,23 @@ VERIFIED = [
  ("ESCO","2412.5","investment adviser","ESCO API search, 2026-09-08"),
  ("ESCO","2412.6","investment fund manager","ESCO API search, 2026-09-08"),
  ("ESCO","2412.11","venture capitalist","ESCO API search, 2026-09-08"),
+ ("ESCO","2511.2","data analyst","ESCO API search, 2026-09-08 (review r1)"),
+ ("ESCO","2511.18","user experience analyst","ESCO API search, 2026-09-08 (review r1)"),
+ ("ESCO","2512.2","software architect","ESCO API search, 2026-09-08 (review r1)"),
+ ("ESCO","2513.3","user interface designer","ESCO API search, 2026-09-08 (review r1)"),
+ ("ESCO","2434.3","ICT presales engineer","ESCO API search, 2026-09-08 (review r1)"),
+ ("ESCO","1223.1","product manager (alt: product development manager)","ESCO API search, 2026-09-08 (review r1)"),
+ ("ESCO","1223.2","research and development manager","ESCO API search, 2026-09-08 (review r1)"),
+ ("ESCO","1330.6","ICT product manager","ESCO API search, 2026-09-08 (review r1)"),
  ("ESCO","—","blockchain / crypto: 0 occupations, 0 skills","ESCO API search, 2026-09-08"),
+ ("ESCO","—","devops: 0 occupations","ESCO API search, 2026-09-08 (review r3)"),
  ("ESCO","—","customer success: no matching occupation","ESCO API search, 2026-09-08"),
  ("O*NET","15-1299.07","Blockchain Engineers","onetonline.org summary page, 2026-09-08"),
  ("O*NET","13-2099.01","Financial Quantitative Analysts","onetonline.org summary page, 2026-09-08"),
+ ("O*NET","15-1299.08","Computer Systems Engineers/Architects","onetonline.org summary page, 2026-09-08 (review r2)"),
+ ("O*NET","11-3031.03","Investment Fund Managers","onetonline.org summary page, 2026-09-08 (review r2)"),
+ ("O*NET","15-2051.01","Business Intelligence Analysts","onetonline.org summary page, 2026-09-08 (review r2)"),
+ ("O*NET","—","current production release is 31.0 (August 2026); 30.3 was May 2026","onetcenter.org/db_releases.html, 2026-09-08 (review r2)"),
 ]
 
 # ================================================================ build
@@ -325,7 +338,7 @@ def build():
         stats[k] = dict(total=len(rs), A=sum(r["coverage"]=="A" for r in rs), W=sum(r["coverage"]=="W" for r in rs), X=sum(r["coverage"]=="X" for r in rs))
 
     onto = dict(name="Open Job Ontology", version=VERSION, build_date=BUILD_DATE, license="CC BY 4.0",
-                upstream=dict(esco="v1.2.1", onet="30.3"),
+                upstream=dict(esco="v1.2.1", onet="31.0"),
                 levels=[dict(code=a, zh=b, en=c, rank=d) for a,b,c,d in LEVELS],
                 coverage={k: dict(zh=v[0], en=v[1], desc=v[2]) for k,v in COVERAGE.items()},
                 industries=[dict(code=k, **v, **stats[k]) for k,v in INDUSTRIES.items()],

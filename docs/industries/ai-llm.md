@@ -2,7 +2,7 @@
 
 > 行业代码 `AI-LLM` · 行业组：AI · 数据 · 软件 · NACE J62/J63 · GB/T 4754 I65
 >
-> Role 数 22：可挂 7 · 弱挂 13 · 自建 2
+> Role 数 22：可挂 11 · 弱挂 9 · 自建 2
 
 本文件由 `scripts/build.py` 生成，修改请改脚本中的数据，不要直接改本文件。
 
@@ -26,7 +26,7 @@
 | `R-AI-LLM-003` | 多模态研究员<br><small>Multimodal Research Scientist</small> | IC2–IC5 | Multimodal RS; 视觉语言模型研究员 | 2511.10 | 15-1221.00 | 弱挂 | 扩散模型; 跨模态对齐 |
 | `R-AI-LLM-004` | 评测 / Benchmark 研究员<br><small>Evaluation Researcher</small> | IC2–IC4 | Eval Lead; 模型评测负责人 | 2511.3 · data scientist | 15-2051.00 · Data Scientists | 弱挂 | 评测集设计; 污染检测 |
 | `R-AI-LLM-005` | 研究工程师<br><small>Research Engineer</small> | IC1–IC4 | Research Engineer; 算法工程师 | 2511.10 | 15-1252.00 · Software Developers | 可挂 | 训练框架; 实验平台 |
-| `R-AI-LLM-006` | 研究负责人<br><small>Head of Research</small> | M2–M4 | Head of Research; 研究院院长 | 1330 (group) · ICT service managers | 11-9121.00 · Natural Sciences Managers | 弱挂 | 研究方向判断; 发表记录 |
+| `R-AI-LLM-006` | 研究负责人<br><small>Head of Research</small> | M2–M4 | Head of Research; 研究院院长 | 1223.2 · research and development manager | 11-9121.00 · Natural Sciences Managers | 可挂 | 研究方向判断; 发表记录 |
 
 ### Engineering
 
@@ -45,22 +45,22 @@
 
 | role_id | Role | 层级 | title 变体 | ESCO 锚点 | O\*NET 锚点 | 覆盖 | 差异化技能（ext） |
 |---|---|---|---|---|---|---|---|
-| `R-AI-LLM-015` | 模型产品经理<br><small>Model Product Manager</small> | IC2–M3 | Model PM; API 产品负责人 | 2434 (group) · ICT sales professionals | 11-2021.00 · Marketing Managers | 弱挂 | 能力 roadmap; 定价; 开发者体验 |
-| `R-AI-LLM-016` | C 端 AI 产品经理<br><small>Consumer AI Product Manager</small> | IC2–M3 | Consumer PM | — | 11-2021.00 | 弱挂 | 增长; 留存; 多模态交互 |
+| `R-AI-LLM-015` | 模型产品经理<br><small>Model Product Manager</small> | IC2–M3 | Model PM; API 产品负责人 | 1330.6 · ICT product manager | 11-2021.00 · Marketing Managers | 可挂 | 能力 roadmap; 定价; 开发者体验 |
+| `R-AI-LLM-016` | C 端 AI 产品经理<br><small>Consumer AI Product Manager</small> | IC2–M3 | Consumer PM | 1223.1 · product manager | 11-2021.00 | 可挂 | 增长; 留存; 多模态交互 |
 | `R-AI-LLM-017` | 开发者关系<br><small>Developer Relations</small> | IC2–M2 | DevRel; Developer Advocate | — | — | 自建 | 技术内容; 社区; SDK 反馈 |
 
 ### Go-to-Market
 
 | role_id | Role | 层级 | title 变体 | ESCO 锚点 | O\*NET 锚点 | 覆盖 | 差异化技能（ext） |
 |---|---|---|---|---|---|---|---|
-| `R-AI-LLM-018` | 企业解决方案架构师<br><small>Solutions Architect</small> | IC2–IC4 | Solutions Architect; FDE | 2434 (group) | 15-1299.08 · Computer Systems Engineers/Architects | 弱挂 | 私有化部署; 微调交付 |
+| `R-AI-LLM-018` | 企业解决方案架构师<br><small>Solutions Architect</small> | IC2–IC4 | Solutions Architect; FDE | 2434.3 · ICT presales engineer | 15-1299.08 · Computer Systems Engineers/Architects | 可挂 | 私有化部署; 微调交付 |
 | `R-AI-LLM-019` | 企业销售<br><small>Enterprise Account Executive</small> | IC2–M3 | Enterprise AE; 大客户销售 | 2434 (group) | 41-4011.00 · Sales Representatives, Technical and Scientific | 可挂 | 算力/Token 计费模式 |
 
 ### Safety & Policy
 
 | role_id | Role | 层级 | title 变体 | ESCO 锚点 | O\*NET 锚点 | 覆盖 | 差异化技能（ext） |
 |---|---|---|---|---|---|---|---|
-| `R-AI-LLM-020` | AI 安全 / 红队<br><small>AI Safety & Red Team</small> | IC2–IC4 | Red Team; Safety Researcher | 2529 (group) · ICT security specialists | 15-1299.05 · Information Security Engineers | 弱挂 | 越狱测试; 有害内容评测 |
+| `R-AI-LLM-020` | AI 安全 / 红队<br><small>AI Safety & Red Team</small> | IC2–IC4 | Red Team; Safety Researcher | 2529 (group) · database and network professionals n.e.c. (ESCO 将 ICT 安全类职业置于此组) | 15-1299.05 · Information Security Engineers | 弱挂 | 越狱测试; 有害内容评测 |
 | `R-AI-LLM-021` | 政策与合规<br><small>AI Policy & Compliance</small> | IC3–M3 | Policy Lead; AI 合规 | 2619.10 · regulatory affairs manager | 13-1041.00 · Compliance Officers | 可挂 | 生成式 AI 备案; 数据出境; EU AI Act |
 
 ### Corporate

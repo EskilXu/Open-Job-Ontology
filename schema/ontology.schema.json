@@ -27,7 +27,7 @@
       "required": ["source", "source_version", "updated_at"],
       "properties": {
         "source": { "type": "string", "description": "ESCO | ONET | ext | firm" },
-        "source_version": { "type": "string", "description": "e.g. 'ESCO v1.2.1', 'O*NET 30.3'" },
+        "source_version": { "type": "string", "description": "e.g. 'ESCO v1.2.1', 'O*NET 31.0'" },
         "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
         "evidence": { "type": "string", "description": "URL or query used to verify the anchor" },
         "updated_at": { "type": "string", "format": "date" }

@@ -30,7 +30,7 @@
 | `R-WEB3-INFRA-004` | 核心协议 / 共识工程师<br><small>Core Protocol Engineer</small> | IC2–IC5 | Core Dev; Consensus Eng | — | 15-1299.07 · Blockchain Engineers | 弱挂 | Rust/Go; P2P; 状态机 |
 | `R-WEB3-INFRA-005` | ZK 电路 / 证明系统工程师<br><small>ZK Engineer</small> | IC2–IC5 | ZK Engineer; Circuit Dev | — | 15-1299.07 | 自建 | Circom/Halo2; 证明系统; 递归证明 |
 | `R-WEB3-INFRA-006` | 智能合约工程师<br><small>Smart Contract Engineer</small> | IC2–IC4 | Solidity Dev; 合约开发 | — | 15-1299.07 | 弱挂 | Solidity/Move/Rust; 升级模式; Gas 优化 |
-| `R-WEB3-INFRA-007` | 智能合约审计师<br><small>Smart Contract Auditor</small> | IC2–IC5 | Auditor; 安全研究员 | 2529 (group) · ICT security specialists | 15-1212.00 | 弱挂 | 形式化验证; 漏洞模式; 审计报告 |
+| `R-WEB3-INFRA-007` | 智能合约审计师<br><small>Smart Contract Auditor</small> | IC2–IC5 | Auditor; 安全研究员 | 2529 (group) · database and network professionals n.e.c. (ESCO 将 ICT 安全类职业置于此组) | 15-1212.00 | 弱挂 | 形式化验证; 漏洞模式; 审计报告 |
 | `R-WEB3-INFRA-008` | DeFi 协议工程师<br><small>DeFi Protocol Engineer</small> | IC2–IC4 | DeFi Dev | — | 15-1299.07 | 自建 | AMM; 借贷; 清算机制 |
 | `R-WEB3-INFRA-009` | 跨链 / 桥工程师<br><small>Cross-chain Engineer</small> | IC2–IC4 | Bridge Eng; 跨链开发 | — | 15-1299.07 | 自建 | 轻客户端; 消息传递; 桥安全 |
 | `R-WEB3-INFRA-010` | 节点 / 验证者运维<br><small>Node & Validator Ops</small> | IC1–IC4 | Node Ops; Validator; DevOps | 2522 (group) | 15-1244.00 | 弱挂 | 多链节点; 监控; 密钥管理 |

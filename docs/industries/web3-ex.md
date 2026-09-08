@@ -2,7 +2,7 @@
 
 > 行业代码 `WEB3-EX` · 行业组：Web3 · 金融 · 投资 · NACE K66 · GB/T 4754 J69
 >
-> Role 数 29：可挂 14 · 弱挂 12 · 自建 3
+> Role 数 29：可挂 14 · 弱挂 13 · 自建 2
 
 本文件由 `scripts/build.py` 生成，修改请改脚本中的数据，不要直接改本文件。
 
@@ -56,9 +56,9 @@
 
 | role_id | Role | 层级 | title 变体 | ESCO 锚点 | O\*NET 锚点 | 覆盖 | 差异化技能（ext） |
 |---|---|---|---|---|---|---|---|
-| `R-WEB3-EX-021` | 合约 / 衍生品产品经理<br><small>Derivatives Product Manager</small> | IC2–M3 | Futures PM | — | 11-2021.00 | 弱挂 | 合约机制; 风险参数 |
-| `R-WEB3-EX-022` | 现货 / 理财产品经理<br><small>Spot & Earn Product Manager</small> | IC2–M3 | Spot PM; Earn PM | — | 11-2021.00 | 弱挂 | 收益产品结构 |
-| `R-WEB3-EX-023` | Web3 钱包 / DeFi 产品经理<br><small>Wallet & DeFi Product Manager</small> | IC2–M3 | Wallet PM; DeFi PM | — | — | 自建 | 链上交互; Gas; 跨链 |
+| `R-WEB3-EX-021` | 合约 / 衍生品产品经理<br><small>Derivatives Product Manager</small> | IC2–M3 | Futures PM | 1223.1 · product manager | 11-2021.00 | 弱挂 | 合约机制; 风险参数 |
+| `R-WEB3-EX-022` | 现货 / 理财产品经理<br><small>Spot & Earn Product Manager</small> | IC2–M3 | Spot PM; Earn PM | 1223.1 · product manager | 11-2021.00 | 弱挂 | 收益产品结构 |
+| `R-WEB3-EX-023` | Web3 钱包 / DeFi 产品经理<br><small>Wallet & DeFi Product Manager</small> | IC2–M3 | Wallet PM; DeFi PM | 1223.1 · product manager | — | 弱挂 | 链上交互; Gas; 跨链 |
 
 ### Growth
 

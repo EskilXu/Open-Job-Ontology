@@ -156,7 +156,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   <h1>用公开分类做骨架，用猎头数据填肉的岗位本体</h1>
   <p class="lede">职业层以 ESCO 为主键，通过欧盟官方 ESCO–O*NET crosswalk 挂接 O*NET 内容模型的维度打分；岗位层（Role）和职位实例层由猎头自建。本页展示 v0.2 覆盖的 7 个试点行业、<span id="n-roles"></span> 个 Role 和 <span id="n-ext"></span> 个自建技能节点，以及每个节点在公开体系里的覆盖状态。</p>
   <div class="meta">
-    <span>上游 <b>ESCO v1.2.1</b> · <b>O*NET 30.3</b></span>
+    <span>上游 <b>ESCO v1.2.1</b> · <b>O*NET 31.0</b></span>
     <span>许可 <b>CC BY 4.0</b></span>
     <span>构建 <b id="built"></b></span>
   </div>
@@ -234,7 +234,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     └── index.template.html</pre>
     <div class="steps">
       <div class="st"><span class="n">1</span><div><b>克隆并构建</b><p><code>python3 scripts/build.py</code> 重新生成所有 CSV / JSON / 文档 / 页面。不需要第三方依赖。</p></div></div>
-      <div class="st"><span class="n">2</span><div><b>加载上游数据</b><p>用 <code>scripts/load_upstream.py</code> 下载 ESCO v1.2.1 CSV 和 O*NET 30.x 数据库，把 Role 表里的锚点 join 到 ESCO URI 和 O*NET 元素打分。</p></div></div>
+      <div class="st"><span class="n">2</span><div><b>加载上游数据</b><p>用 <code>scripts/load_upstream.py</code> 下载 ESCO v1.2.1 CSV 和 O*NET 31.x 数据库，把 Role 表里的锚点 join 到 ESCO URI 和 O*NET 元素打分。</p></div></div>
       <div class="st"><span class="n">3</span><div><b>私有层落地</b><p>按 <code>schema/ontology.schema.json</code> 的 Role / Position 定义建自己的表，填 title 变体、技能权重、薪酬带宽和成单结果——这部分不进公开仓库。</p></div></div>
       <div class="st"><span class="n">4</span><div><b>贡献回来</b><p>新增行业或 Role 只改 <code>build.py</code> 的数据段并附核验证据（ESCO API 查询或 O*NET 页面），见 CONTRIBUTING.md。</p></div></div>
     </div>
@@ -249,7 +249,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <section id="license"><div class="wrap">
   <header><h2>许可与署名</h2><p>本框架与上游同为 CC BY 4.0，可商用；署名要求见 ATTRIBUTION.md。</p></header>
   <div class="lic">
-    <div class="l"><b>O*NET 30.3 Database</b><span>USDOL/ETA · CC BY 4.0 · 署名须含版本号</span></div>
+    <div class="l"><b>O*NET 31.0 Database</b><span>USDOL/ETA · CC BY 4.0 · 署名须含版本号</span></div>
     <div class="l"><b>ESCO v1.2.1</b><span>European Commission · CC BY 4.0（Europa 通用许可）</span></div>
     <div class="l"><b>ESCO–O*NET crosswalk</b><span>随 ESCO 发布 · 同上</span></div>
     <div class="l"><b>国家职业分类大典 2022</b><span>政府出版物，无明确开放许可 · 只引用编码，不复制文本</span></div>

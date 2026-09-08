@@ -1,11 +1,11 @@
 {
  "name": "Open Job Ontology",
- "version": "0.2.0",
+ "version": "0.2.1",
  "build_date": "2026-09-08",
  "license": "CC BY 4.0",
  "upstream": {
   "esco": "v1.2.1",
-  "onet": "30.3"
+  "onet": "31.0"
  },
  "levels": [
   {
@@ -95,8 +95,8 @@
    "gbt": "I65",
    "group": "AI · 数据 · 软件",
    "total": 22,
-   "A": 7,
-   "W": 13,
+   "A": 11,
+   "W": 9,
    "X": 2
   },
   {
@@ -107,8 +107,8 @@
    "gbt": "I65",
    "group": "AI · 数据 · 软件",
    "total": 15,
-   "A": 7,
-   "W": 8,
+   "A": 9,
+   "W": 6,
    "X": 0
   },
   {
@@ -119,8 +119,8 @@
    "gbt": "I65",
    "group": "AI · 数据 · 软件",
    "total": 28,
-   "A": 19,
-   "W": 6,
+   "A": 22,
+   "W": 3,
    "X": 3
   },
   {
@@ -132,8 +132,8 @@
    "group": "Web3 · 金融 · 投资",
    "total": 29,
    "A": 14,
-   "W": 12,
-   "X": 3
+   "W": 13,
+   "X": 2
   },
   {
    "code": "WEB3-INFRA",
@@ -266,13 +266,13 @@
    "level_min": "M2",
    "level_max": "M4",
    "title_variants": "Head of Research; 研究院院长",
-   "esco": "1330 (group) · ICT service managers",
+   "esco": "1223.2 · research and development manager",
    "onet": "11-9121.00 · Natural Sciences Managers",
-   "coverage": "W",
+   "coverage": "A",
    "ext_skills": "研究方向判断; 发表记录",
    "role_id": "R-AI-LLM-006",
-   "coverage_zh": "弱挂",
-   "coverage_en": "weak",
+   "coverage_zh": "可挂",
+   "coverage_en": "anchored",
    "industry_zh": "AI 大模型公司"
   },
   {
@@ -419,13 +419,13 @@
    "level_min": "IC2",
    "level_max": "M3",
    "title_variants": "Model PM; API 产品负责人",
-   "esco": "2434 (group) · ICT sales professionals",
+   "esco": "1330.6 · ICT product manager",
    "onet": "11-2021.00 · Marketing Managers",
-   "coverage": "W",
+   "coverage": "A",
    "ext_skills": "能力 roadmap; 定价; 开发者体验",
    "role_id": "R-AI-LLM-015",
-   "coverage_zh": "弱挂",
-   "coverage_en": "weak",
+   "coverage_zh": "可挂",
+   "coverage_en": "anchored",
    "industry_zh": "AI 大模型公司"
   },
   {
@@ -436,13 +436,13 @@
    "level_min": "IC2",
    "level_max": "M3",
    "title_variants": "Consumer PM",
-   "esco": "—",
+   "esco": "1223.1 · product manager",
    "onet": "11-2021.00",
-   "coverage": "W",
+   "coverage": "A",
    "ext_skills": "增长; 留存; 多模态交互",
    "role_id": "R-AI-LLM-016",
-   "coverage_zh": "弱挂",
-   "coverage_en": "weak",
+   "coverage_zh": "可挂",
+   "coverage_en": "anchored",
    "industry_zh": "AI 大模型公司"
   },
   {
@@ -470,13 +470,13 @@
    "level_min": "IC2",
    "level_max": "IC4",
    "title_variants": "Solutions Architect; FDE",
-   "esco": "2434 (group)",
+   "esco": "2434.3 · ICT presales engineer",
    "onet": "15-1299.08 · Computer Systems Engineers/Architects",
-   "coverage": "W",
+   "coverage": "A",
    "ext_skills": "私有化部署; 微调交付",
    "role_id": "R-AI-LLM-018",
-   "coverage_zh": "弱挂",
-   "coverage_en": "weak",
+   "coverage_zh": "可挂",
+   "coverage_en": "anchored",
    "industry_zh": "AI 大模型公司"
   },
   {
@@ -504,7 +504,7 @@
    "level_min": "IC2",
    "level_max": "IC4",
    "title_variants": "Red Team; Safety Researcher",
-   "esco": "2529 (group) · ICT security specialists",
+   "esco": "2529 (group) · database and network professionals n.e.c. (ESCO 将 ICT 安全类职业置于此组)",
    "onet": "15-1299.05 · Information Security Engineers",
    "coverage": "W",
    "ext_skills": "越狱测试; 有害内容评测",
@@ -674,7 +674,7 @@
    "level_min": "IC1",
    "level_max": "IC4",
    "title_variants": "Data Analyst; 业务分析师",
-   "esco": "2511.3",
+   "esco": "2511.2 · data analyst",
    "onet": "15-2051.01 · Business Intelligence Analysts",
    "coverage": "A",
    "ext_skills": "SQL; 归因; 实验设计",
@@ -759,13 +759,13 @@
    "level_min": "IC2",
    "level_max": "M3",
    "title_variants": "Data PM; 数据平台产品",
-   "esco": "—",
+   "esco": "1330.6 · ICT product manager",
    "onet": "11-2021.00",
-   "coverage": "W",
+   "coverage": "A",
    "ext_skills": "指标体系; 数据 API",
    "role_id": "R-BIGDATA-013",
-   "coverage_zh": "弱挂",
-   "coverage_en": "weak",
+   "coverage_zh": "可挂",
+   "coverage_en": "anchored",
    "industry_zh": "大数据 / 数据平台公司"
   },
   {
@@ -776,13 +776,13 @@
    "level_min": "IC2",
    "level_max": "IC4",
    "title_variants": "Solutions Architect; 售前架构",
-   "esco": "2434 (group)",
+   "esco": "2434.3 · ICT presales engineer",
    "onet": "15-1299.08",
-   "coverage": "W",
+   "coverage": "A",
    "ext_skills": "POC; 迁移方案",
    "role_id": "R-BIGDATA-014",
-   "coverage_zh": "弱挂",
-   "coverage_en": "weak",
+   "coverage_zh": "可挂",
+   "coverage_en": "anchored",
    "industry_zh": "大数据 / 数据平台公司"
   },
   {
@@ -929,7 +929,7 @@
    "level_min": "IC4",
    "level_max": "IC5",
    "title_variants": "Architect; 首席架构师",
-   "esco": "2511 (group)",
+   "esco": "2512.2 · software architect",
    "onet": "15-1299.08 · Computer Systems Engineers/Architects",
    "coverage": "A",
    "ext_skills": "微服务; 演进式架构",
@@ -980,13 +980,13 @@
    "level_min": "IC2",
    "level_max": "M3",
    "title_variants": "PM; 产品负责人",
-   "esco": "—",
+   "esco": "1330.6 · ICT product manager",
    "onet": "11-2021.00",
-   "coverage": "W",
+   "coverage": "A",
    "ext_skills": "PRD; 优先级; 数据驱动",
    "role_id": "R-SAAS-011",
-   "coverage_zh": "弱挂",
-   "coverage_en": "weak",
+   "coverage_zh": "可挂",
+   "coverage_en": "anchored",
    "industry_zh": "软件服务 SaaS 公司"
   },
   {
@@ -997,7 +997,7 @@
    "level_min": "IC1",
    "level_max": "IC4",
    "title_variants": "UX Designer; 交互设计",
-   "esco": "2513 (group) · web and multimedia developers",
+   "esco": "2513.3 · user interface designer",
    "onet": "15-1255.00 · Web and Digital Interface Designers",
    "coverage": "A",
    "ext_skills": "设计系统; 可用性测试",
@@ -1014,13 +1014,13 @@
    "level_min": "IC2",
    "level_max": "IC4",
    "title_variants": "UX Researcher",
-   "esco": "2431 (group) · advertising and marketing professionals",
+   "esco": "2511.18 · user experience analyst",
    "onet": "13-1161.00 · Market Research Analysts",
-   "coverage": "W",
-   "ext_skills": "",
+   "coverage": "A",
+   "ext_skills": "可用性测试; 访谈",
    "role_id": "R-SAAS-013",
-   "coverage_zh": "弱挂",
-   "coverage_en": "weak",
+   "coverage_zh": "可挂",
+   "coverage_en": "anchored",
    "industry_zh": "软件服务 SaaS 公司"
   },
   {
@@ -1099,13 +1099,13 @@
    "level_min": "IC2",
    "level_max": "IC4",
    "title_variants": "SE; 售前顾问",
-   "esco": "2434 (group) · ICT sales professionals",
+   "esco": "2434.3 · ICT presales engineer",
    "onet": "41-9031.00 · Sales Engineers",
-   "coverage": "W",
+   "coverage": "A",
    "ext_skills": "POC; 竞品对比",
    "role_id": "R-SAAS-018",
-   "coverage_zh": "弱挂",
-   "coverage_en": "weak",
+   "coverage_zh": "可挂",
+   "coverage_en": "anchored",
    "industry_zh": "软件服务 SaaS 公司"
   },
   {
@@ -1626,7 +1626,7 @@
    "level_min": "IC2",
    "level_max": "M3",
    "title_variants": "Futures PM",
-   "esco": "—",
+   "esco": "1223.1 · product manager",
    "onet": "11-2021.00",
    "coverage": "W",
    "ext_skills": "合约机制; 风险参数",
@@ -1643,7 +1643,7 @@
    "level_min": "IC2",
    "level_max": "M3",
    "title_variants": "Spot PM; Earn PM",
-   "esco": "—",
+   "esco": "1223.1 · product manager",
    "onet": "11-2021.00",
    "coverage": "W",
    "ext_skills": "收益产品结构",
@@ -1660,13 +1660,13 @@
    "level_min": "IC2",
    "level_max": "M3",
    "title_variants": "Wallet PM; DeFi PM",
-   "esco": "—",
+   "esco": "1223.1 · product manager",
    "onet": "—",
-   "coverage": "X",
+   "coverage": "W",
    "ext_skills": "链上交互; Gas; 跨链",
    "role_id": "R-WEB3-EX-023",
-   "coverage_zh": "自建",
-   "coverage_en": "extension",
+   "coverage_zh": "弱挂",
+   "coverage_en": "weak",
    "industry_zh": "Web3 交易所"
   },
   {
@@ -1881,7 +1881,7 @@
    "level_min": "IC2",
    "level_max": "IC5",
    "title_variants": "Auditor; 安全研究员",
-   "esco": "2529 (group) · ICT security specialists",
+   "esco": "2529 (group) · database and network professionals n.e.c. (ESCO 将 ICT 安全类职业置于此组)",
    "onet": "15-1212.00",
    "coverage": "W",
    "ext_skills": "形式化验证; 漏洞模式; 审计报告",
@@ -3099,9 +3099,63 @@
   },
   {
    "source": "ESCO",
+   "code": "2511.2",
+   "label": "data analyst",
+   "evidence": "ESCO API search, 2026-09-08 (review r1)"
+  },
+  {
+   "source": "ESCO",
+   "code": "2511.18",
+   "label": "user experience analyst",
+   "evidence": "ESCO API search, 2026-09-08 (review r1)"
+  },
+  {
+   "source": "ESCO",
+   "code": "2512.2",
+   "label": "software architect",
+   "evidence": "ESCO API search, 2026-09-08 (review r1)"
+  },
+  {
+   "source": "ESCO",
+   "code": "2513.3",
+   "label": "user interface designer",
+   "evidence": "ESCO API search, 2026-09-08 (review r1)"
+  },
+  {
+   "source": "ESCO",
+   "code": "2434.3",
+   "label": "ICT presales engineer",
+   "evidence": "ESCO API search, 2026-09-08 (review r1)"
+  },
+  {
+   "source": "ESCO",
+   "code": "1223.1",
+   "label": "product manager (alt: product development manager)",
+   "evidence": "ESCO API search, 2026-09-08 (review r1)"
+  },
+  {
+   "source": "ESCO",
+   "code": "1223.2",
+   "label": "research and development manager",
+   "evidence": "ESCO API search, 2026-09-08 (review r1)"
+  },
+  {
+   "source": "ESCO",
+   "code": "1330.6",
+   "label": "ICT product manager",
+   "evidence": "ESCO API search, 2026-09-08 (review r1)"
+  },
+  {
+   "source": "ESCO",
    "code": "—",
    "label": "blockchain / crypto: 0 occupations, 0 skills",
    "evidence": "ESCO API search, 2026-09-08"
+  },
+  {
+   "source": "ESCO",
+   "code": "—",
+   "label": "devops: 0 occupations",
+   "evidence": "ESCO API search, 2026-09-08 (review r3)"
   },
   {
    "source": "ESCO",
@@ -3120,6 +3174,30 @@
    "code": "13-2099.01",
    "label": "Financial Quantitative Analysts",
    "evidence": "onetonline.org summary page, 2026-09-08"
+  },
+  {
+   "source": "O*NET",
+   "code": "15-1299.08",
+   "label": "Computer Systems Engineers/Architects",
+   "evidence": "onetonline.org summary page, 2026-09-08 (review r2)"
+  },
+  {
+   "source": "O*NET",
+   "code": "11-3031.03",
+   "label": "Investment Fund Managers",
+   "evidence": "onetonline.org summary page, 2026-09-08 (review r2)"
+  },
+  {
+   "source": "O*NET",
+   "code": "15-2051.01",
+   "label": "Business Intelligence Analysts",
+   "evidence": "onetonline.org summary page, 2026-09-08 (review r2)"
+  },
+  {
+   "source": "O*NET",
+   "code": "—",
+   "label": "current production release is 31.0 (August 2026); 30.3 was May 2026",
+   "evidence": "onetcenter.org/db_releases.html, 2026-09-08 (review r2)"
   }
  ]
 }
