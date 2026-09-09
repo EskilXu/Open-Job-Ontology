@@ -4,7 +4,7 @@
 An open job ontology for executive search: ESCO / O\*NET as the public skeleton, headhunter data as the private flesh.
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
-版本 0.2.1 · 上游 ESCO v1.2.1 · O\*NET 31.0 · 构建 2026-09-08
+版本 0.2.2 · 上游 ESCO v1.2.1 · O\*NET 31.0 · 构建 2026-09-08
 
 ---
 
@@ -63,7 +63,7 @@ open-job-ontology/
 │   ├── levels.csv            层级体系 IC1–IC5 / M1–M4 / C
 │   ├── roles.csv             L4 Role 清单（生成）
 │   ├── ext_skills.csv        ext: 技能节点（生成）
-│   ├── verified_anchors.csv  已核验的 ESCO / O*NET 编码及证据
+│   ├── verified_anchors.csv  已核验的编码与上游规模数据及其证据
 │   └── ontology.json         全量打包（生成）
 ├── scripts/
 │   ├── build.py              单一数据源 → 全部产物
@@ -85,7 +85,7 @@ open-job-ontology/
 
 ## 数据来源与核验
 
-所有写进 `data/verified_anchors.csv` 的编码都在构建日通过 ESCO API（`https://ec.europa.eu/esco/api/search`）或 O\*NET OnLine 页面确认。未列出的 O\*NET 编码是常见对应关系，加载数据库后请二次核对。四位 ISCO 编码后标 `(group)` 表示挂在职业组，不是具体 ESCO 单元。
+所有写进 `data/verified_anchors.csv` 的 ESCO / O\*NET 编码都在构建日通过 ESCO API（`https://ec.europa.eu/esco/api/search`）或 O\*NET OnLine 页面确认；其余行记录的是各体系的公开规模数据（用于站点"定位"对照表），证据列注明了来源页面与核对日期。未列出的 O\*NET 编码是常见对应关系，加载数据库后请二次核对。四位 ISCO 编码后标 `(group)` 表示挂在职业组，不是具体 ESCO 单元。
 
 - O\*NET Database — https://www.onetcenter.org/database.html
 - ESCO — https://esco.ec.europa.eu/en/use-esco/download

@@ -9,7 +9,7 @@ import csv, json, os, io
 from collections import OrderedDict, defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VERSION = "0.2.1"
+VERSION = "0.2.2"
 BUILD_DATE = "2026-09-08"
 
 # ---------------------------------------------------------------- levels
@@ -292,6 +292,11 @@ VERIFIED = [
  ("ESCO","—","blockchain / crypto: 0 occupations, 0 skills","ESCO API search, 2026-09-08"),
  ("ESCO","—","devops: 0 occupations","ESCO API search, 2026-09-08 (review r3)"),
  ("ESCO","—","customer success: no matching occupation","ESCO API search, 2026-09-08"),
+ ("O*NET","—","1,016 occupational titles (923 data-level)","onetcenter.org/overview.html via search, 2026-09-08"),
+ ("ESCO","—","v1.2: ~3,039 occupations, ~13,890 skills, 28 languages; v1.2.1 2025-12 quality update","esco.ec.europa.eu escopedia, 2026-09-08"),
+ ("Lightcast","—","33,000+ skills (3-tier), 1,900+ specialized occupations (4-level), skills API free for nonprofits","lightcast.io/open-skills, our-taxonomies, 2026-09-08"),
+ ("LinkedIn","—","41,000+ standardized skills in Skills Graph","linkedin.com engineering blog, 2026-09-08"),
+ ("国家职业分类大典","—","2022 版 1,639 个职业，首次标识 97 个数字职业","新华网 / 中国就业网, 2026-09-08"),
  ("O*NET","15-1299.07","Blockchain Engineers","onetonline.org summary page, 2026-09-08"),
  ("O*NET","13-2099.01","Financial Quantitative Analysts","onetonline.org summary page, 2026-09-08"),
  ("O*NET","15-1299.08","Computer Systems Engineers/Architects","onetonline.org summary page, 2026-09-08 (review r2)"),
@@ -378,10 +383,13 @@ def build():
     tpl = f"{ROOT}/site/index.template.html"
     if os.path.exists(tpl):
         body = open(tpl, encoding="utf-8").read().replace("__ONTOLOGY_JSON__", json.dumps(onto, ensure_ascii=False).replace("</", "<\\/"))
-        full = ('<!doctype html>\n<html lang="zh-CN">\n<head>\n<meta charset="utf-8">\n'
-                '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
-                '<meta name="description" content="Open Job Ontology — 用 ESCO/O*NET 做骨架、猎头数据填肉的开源岗位本体">\n'
-                '</head>\n<body>\n' + body + '\n</body>\n</html>\n')
+        full = ('<!DOCTYPE html>\n<html lang="zh-CN">\n<head>\n<meta charset="utf-8">\n'
+                '<meta name="viewport" content="width=device-width,initial-scale=1">\n'
+                '<title>Open Job Ontology</title>\n'
+                '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
+                '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700'
+                '&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&display=swap">\n'
+                '</head>\n<body>' + body + '\n</body>\n</html>\n')
         open(f"{ROOT}/index.html", "w", encoding="utf-8").write(full)
         open(f"{ROOT}/site/artifact.html", "w", encoding="utf-8").write(body)
     print(f"roles={len(R)} ext_skills={len(EXT)} industries={len(INDUSTRIES)}")

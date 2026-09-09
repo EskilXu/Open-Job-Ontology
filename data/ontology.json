@@ -1,6 +1,6 @@
 {
  "name": "Open Job Ontology",
- "version": "0.2.1",
+ "version": "0.2.2",
  "build_date": "2026-09-08",
  "license": "CC BY 4.0",
  "upstream": {
@@ -3162,6 +3162,36 @@
    "code": "—",
    "label": "customer success: no matching occupation",
    "evidence": "ESCO API search, 2026-09-08"
+  },
+  {
+   "source": "O*NET",
+   "code": "—",
+   "label": "1,016 occupational titles (923 data-level)",
+   "evidence": "onetcenter.org/overview.html via search, 2026-09-08"
+  },
+  {
+   "source": "ESCO",
+   "code": "—",
+   "label": "v1.2: ~3,039 occupations, ~13,890 skills, 28 languages; v1.2.1 2025-12 quality update",
+   "evidence": "esco.ec.europa.eu escopedia, 2026-09-08"
+  },
+  {
+   "source": "Lightcast",
+   "code": "—",
+   "label": "33,000+ skills (3-tier), 1,900+ specialized occupations (4-level), skills API free for nonprofits",
+   "evidence": "lightcast.io/open-skills, our-taxonomies, 2026-09-08"
+  },
+  {
+   "source": "LinkedIn",
+   "code": "—",
+   "label": "41,000+ standardized skills in Skills Graph",
+   "evidence": "linkedin.com engineering blog, 2026-09-08"
+  },
+  {
+   "source": "国家职业分类大典",
+   "code": "—",
+   "label": "2022 版 1,639 个职业，首次标识 97 个数字职业",
+   "evidence": "新华网 / 中国就业网, 2026-09-08"
   },
   {
    "source": "O*NET",

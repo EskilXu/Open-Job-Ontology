@@ -1,5 +1,3 @@
-<title>Open Job Ontology</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&display=swap">
 <style>
 :root{
   --ground:#F4F6F8; --surface:#FFFFFF; --surface-2:#EDF0F3; --line:#D6DBE2;
@@ -67,6 +65,21 @@ nav.top a:hover{background:var(--surface-2);color:var(--ink)}
 section{padding:40px 0;border-top:1px solid var(--line)}
 section header{display:flex;align-items:baseline;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:22px}
 section header p{color:var(--muted);max-width:60ch}
+
+/* positioning */
+.pos-lede{color:var(--ink-2);max-width:68ch;margin-bottom:18px}
+.pos{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface);box-shadow:var(--shadow)}
+.pos table{min-width:860px}
+.pos th:first-child,.pos td:first-child{position:sticky;left:0;background:var(--surface);z-index:1;min-width:190px}
+.pos th:first-child{background:var(--surface-2)}
+.pos tr.self td{background:var(--accent-soft)}
+.pos tr.self td:first-child{background:var(--accent-soft);font-weight:600;color:var(--accent-ink)}
+.pos td small{display:block;color:var(--muted);font-size:.76rem}
+.dot3{display:inline-block;width:10px;height:10px;border-radius:50%;vertical-align:-1px;margin-right:6px}
+.dot3.y{background:var(--ok)} .dot3.p{background:var(--warn)} .dot3.n{background:var(--line)}
+.pos-notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:18px}
+.pos-notes .n{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 14px;font-size:.88rem;color:var(--ink-2)}
+.pos-notes .n b{display:block;color:var(--ink);font-weight:600;margin-bottom:4px}
 
 /* stack diagram */
 .stack{display:grid;grid-template-columns:72px 1fr 150px 90px;gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface);box-shadow:var(--shadow)}
@@ -147,7 +160,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <div class="mast"><div class="wrap">
   <div class="brand"><span class="mark" aria-hidden="true"></span>Open Job Ontology <small id="ver"></small></div>
   <nav class="top" aria-label="页面导航">
-    <a href="#stack">分层结构</a><a href="#coverage">覆盖率</a><a href="#roles">Role 浏览</a><a href="#ext">扩展技能</a><a href="#repo">仓库与用法</a><a href="#verify">核验</a><a href="#license">许可</a>
+    <a href="#positioning">定位</a><a href="#stack">分层结构</a><a href="#coverage">覆盖率</a><a href="#roles">Role 浏览</a><a href="#ext">扩展技能</a><a href="#repo">仓库与用法</a><a href="#verify">核验</a><a href="#license">许可</a>
   </nav>
 </div></div>
 
@@ -166,6 +179,29 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <span class="chip X"><i class="dot"></i>自建 · 公开体系无节点，ext 命名空间</span>
   </div>
 </div></div>
+
+<section id="positioning"><div class="wrap">
+  <header><h2>在开源数据库版图里的位置</h2><p>公开体系都停在"职业"或"技能"层；商业图谱不开放；国内标准粒度太粗。本项目只做一件事：把中高端招聘真正需要的"岗位层"开放出来。</p></header>
+  <p class="pos-lede">下表按"覆盖哪一层"比较。<span class="dot3 y"></span>有 <span class="dot3 p"></span>部分 / 间接 <span class="dot3 n"></span>无。数量均为公开资料（2026-09 核对），详见页尾核验记录。</p>
+  <div class="pos"><table>
+    <thead><tr><th>体系</th><th>职业层 L2</th><th>技能层 L3</th><th>岗位 / 层级 L4</th><th>行业专项</th><th>中文</th><th>开放 / 商用</th><th>定位</th></tr></thead>
+    <tbody>
+      <tr><td>O*NET 31.0<small>美国劳工部</small></td><td><span class="dot3 y"></span>1,016 职业，每职业几十个维度打分</td><td><span class="dot3 p"></span>35 通用 Skills + 33 Knowledge，非细粒度技能库</td><td><span class="dot3 n"></span>无</td><td><span class="dot3 n"></span>美国口径</td><td><span class="dot3 n"></span></td><td><span class="dot3 y"></span>CC BY 4.0</td><td>职业描述的维度模板</td></tr>
+      <tr><td>ESCO v1.2.1<small>欧盟委员会</small></td><td><span class="dot3 y"></span>3,039 职业，对齐 ISCO-08</td><td><span class="dot3 y"></span>13,890 技能/知识，职业↔技能多对多</td><td><span class="dot3 n"></span>无</td><td><span class="dot3 p"></span>数字/绿色转型有专项；Web3 为 0</td><td><span class="dot3 n"></span>28 语无中文</td><td><span class="dot3 y"></span>CC BY 4.0</td><td>职业–技能映射的骨架</td></tr>
+      <tr><td>Lightcast<small>商业</small></td><td><span class="dot3 y"></span>1,900+ 细分职业，四层</td><td><span class="dot3 y"></span>33,000+ 技能，来自招聘广告</td><td><span class="dot3 p"></span>有职位名称库，无层级/薪酬带宽</td><td><span class="dot3 y"></span>随真实 JD 更新</td><td><span class="dot3 n"></span></td><td><span class="dot3 p"></span>技能库对非营利免费，商用付费</td><td>"JD → 分类"路线的商业验证</td></tr>
+      <tr><td>LinkedIn Skills Graph<small>商业</small></td><td><span class="dot3 p"></span>内部标准化职位</td><td><span class="dot3 y"></span>41,000+ 技能</td><td><span class="dot3 p"></span>内部有，不开放</td><td><span class="dot3 y"></span></td><td><span class="dot3 p"></span></td><td><span class="dot3 n"></span>不开放，驱动自家产品</td><td>图谱藏在产品后面收费</td></tr>
+      <tr><td>国家职业分类大典 2022<small>人社部</small></td><td><span class="dot3 y"></span>1,639 职业，97 个数字职业</td><td><span class="dot3 n"></span>无</td><td><span class="dot3 n"></span>无</td><td><span class="dot3 n"></span></td><td><span class="dot3 y"></span></td><td><span class="dot3 p"></span>政府出版物，无明确开放许可</td><td>国内合规与统计口径</td></tr>
+      <tr><td>Boss / 猎聘内部标签<small>商业</small></td><td><span class="dot3 p"></span>三级左右职位树</td><td><span class="dot3 p"></span>技能标签</td><td><span class="dot3 p"></span>有，不开放</td><td><span class="dot3 y"></span></td><td><span class="dot3 y"></span></td><td><span class="dot3 n"></span>不开放</td><td>平台自用匹配</td></tr>
+      <tr class="self"><td>Open Job Ontology<small>本项目</small></td><td><span class="dot3 p"></span>不自建，以 ESCO URI 为主键 + O*NET crosswalk</td><td><span class="dot3 p"></span>ESCO 为主 + ext: 自建 47 节点</td><td><span class="dot3 y"></span>143 Role：层级 IC/M/C、title 变体、隐性要求、薪酬带宽字段</td><td><span class="dot3 y"></span>7 个行业，含 ESCO 空白的 Web3 / 量化</td><td><span class="dot3 y"></span>中文主标签</td><td><span class="dot3 y"></span>CC BY 4.0；L4 数据私有、字段开源</td><td>公开体系之上的"中高端岗位层"</td></tr>
+    </tbody>
+  </table></div>
+  <div class="pos-notes">
+    <div class="n"><b>不做什么</b>不重建职业分类树，不和招聘平台比覆盖面，不发布任何薪酬或候选人数据。</div>
+    <div class="n"><b>补什么</b>公开体系共同缺失的三样：层级（总监 vs VP）、行业专项岗位（尤其 ESCO 为零的 Web3 / 量化）、中文标签。</div>
+    <div class="n"><b>怎么共存</b>ESCO / O*NET 更新时，ext: 节点按 parent_hint 回收到上游；商业图谱可把本项目当作中高端岗位的对照表，反之亦然。</div>
+    <div class="n"><b>谁用</b>猎头与企业 TA 团队做 JD 归一和匹配；HR SaaS 做岗位字典；研究者做中国中高端劳动力市场分析。</div>
+  </div>
+</div></section>
 
 <section id="stack"><div class="wrap">
   <header><h2>六层结构</h2><p>前四层可开源，后两层是猎头资产：字段定义开源，数据私有。</p></header>

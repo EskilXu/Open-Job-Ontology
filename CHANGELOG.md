@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.2 — 2026-09-08（站点定位章节）
+
+**新增**
+- 站点新增"定位"章节：按"覆盖哪一层"横向对照 O\*NET 31.0、ESCO v1.2.1、Lightcast、LinkedIn Skills Graph、国家职业分类大典 2022、招聘平台内部标签，说明本项目只做公开体系之上的 L4 岗位层，并写明"不做什么"（不重建职业分类树、不比覆盖面、不发布私有数据）。
+- 5 条上游规模核验记录，支撑对照表中的数量：O\*NET 1,016 个职业（923 个有数据）、ESCO v1.2 约 3,039 职业 / 13,890 技能 / 28 语、Lightcast 33,000+ 技能与 1,900+ 细分职业、LinkedIn Skills Graph 41,000+ 技能、大典 2022 版 1,639 个职业含 97 个数字职业。核验记录从 28 条增至 33 条。
+
+**修正**
+- 定位章节原先只改在生成物 `index.html` 上，没有回写 `site/index.template.html` 和 `scripts/build.py`，任何人重跑构建都会把它覆盖掉。现已回填模板与页头，`python3 scripts/build.py` 可逐字节复现 `index.html`。
+- 版本号统一为 0.2.2：`scripts/build.py`、`README.md`、`ATTRIBUTION.md`、`data/ontology.json` 此前仍写 0.2.1，只有页面内嵌 JSON 是 0.2.2。
+
 ## 0.2.1 — 2026-09-08（三轮准确性复核）
 
 **修正**
