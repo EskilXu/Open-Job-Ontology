@@ -167,7 +167,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <div class="hero"><div class="wrap">
   <p class="eyebrow">Headhunter-grade job ontology · 开源标准框架</p>
   <h1>用公开分类做骨架，用猎头数据填肉的岗位本体</h1>
-  <p class="lede">职业层以 ESCO 为主键，通过欧盟官方 ESCO–O*NET crosswalk 挂接 O*NET 内容模型的维度打分；岗位层（Role）和职位实例层由猎头自建。本页展示 v0.2 覆盖的 7 个试点行业、<span id="n-roles"></span> 个 Role 和 <span id="n-ext"></span> 个自建技能节点，以及每个节点在公开体系里的覆盖状态。</p>
+  <p class="lede">职业层以 ESCO 为主键，通过欧盟官方 ESCO–O*NET crosswalk 挂接 O*NET 内容模型的维度打分；岗位层（Role）和职位实例层由猎头自建。本页展示 v0.3 覆盖的 7 个试点行业、<span id="n-roles"></span> 个 Role 和 <span id="n-ext"></span> 个自建技能节点，以及每个节点在公开体系里的覆盖状态。</p>
   <div class="meta">
     <span>上游 <b>ESCO v1.2.1</b> · <b>O*NET 31.0</b></span>
     <span>许可 <b>CC BY 4.0</b></span>
@@ -182,7 +182,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <section id="positioning"><div class="wrap">
   <header><h2>在开源数据库版图里的位置</h2><p>公开体系都停在"职业"或"技能"层；商业图谱不开放；国内标准粒度太粗。本项目只做一件事：把中高端招聘真正需要的"岗位层"开放出来。</p></header>
-  <p class="pos-lede">下表按"覆盖哪一层"比较。<span class="dot3 y"></span>有 <span class="dot3 p"></span>部分 / 间接 <span class="dot3 n"></span>无。数量均为公开资料（2026-09 核对），详见页尾核验记录。</p>
+  <p class="pos-lede">下表按"覆盖哪一层"比较。<span class="dot3 y"></span>有 <span class="dot3 p"></span>部分 / 间接 <span class="dot3 n"></span>无。数量均为公开资料（2026-11 核对），详见页尾核验记录。</p>
   <div class="pos"><table>
     <thead><tr><th>体系</th><th>职业层 L2</th><th>技能层 L3</th><th>岗位 / 层级 L4</th><th>行业专项</th><th>中文</th><th>开放 / 商用</th><th>定位</th></tr></thead>
     <tbody>
@@ -190,9 +190,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <tr><td>ESCO v1.2.1<small>欧盟委员会</small></td><td><span class="dot3 y"></span>3,039 职业，对齐 ISCO-08</td><td><span class="dot3 y"></span>13,890 技能/知识，职业↔技能多对多</td><td><span class="dot3 n"></span>无</td><td><span class="dot3 p"></span>数字/绿色转型有专项；Web3 为 0</td><td><span class="dot3 n"></span>28 语无中文</td><td><span class="dot3 y"></span>CC BY 4.0</td><td>职业–技能映射的骨架</td></tr>
       <tr><td>Lightcast<small>商业</small></td><td><span class="dot3 y"></span>1,900+ 细分职业，四层</td><td><span class="dot3 y"></span>33,000+ 技能，来自招聘广告</td><td><span class="dot3 p"></span>有职位名称库，无层级/薪酬带宽</td><td><span class="dot3 y"></span>随真实 JD 更新</td><td><span class="dot3 n"></span></td><td><span class="dot3 p"></span>技能库对非营利免费，商用付费</td><td>"JD → 分类"路线的商业验证</td></tr>
       <tr><td>LinkedIn Skills Graph<small>商业</small></td><td><span class="dot3 p"></span>内部标准化职位</td><td><span class="dot3 y"></span>41,000+ 技能</td><td><span class="dot3 p"></span>内部有，不开放</td><td><span class="dot3 y"></span></td><td><span class="dot3 p"></span></td><td><span class="dot3 n"></span>不开放，驱动自家产品</td><td>图谱藏在产品后面收费</td></tr>
-      <tr><td>国家职业分类大典 2022<small>人社部</small></td><td><span class="dot3 y"></span>1,639 职业，97 个数字职业</td><td><span class="dot3 n"></span>无</td><td><span class="dot3 n"></span>无</td><td><span class="dot3 n"></span></td><td><span class="dot3 y"></span></td><td><span class="dot3 p"></span>政府出版物，无明确开放许可</td><td>国内合规与统计口径</td></tr>
+      <tr><td>国家职业分类大典 2022<small>人社部</small></td><td><span class="dot3 y"></span>1,639 职业，97 个数字职业；此后历批新职业累计 121 个（第八批 2026-09），数字职业累计 113 个</td><td><span class="dot3 n"></span>无</td><td><span class="dot3 n"></span>无</td><td><span class="dot3 n"></span></td><td><span class="dot3 y"></span></td><td><span class="dot3 p"></span>政府出版物，无明确开放许可</td><td>国内合规与统计口径</td></tr>
       <tr><td>Boss / 猎聘内部标签<small>商业</small></td><td><span class="dot3 p"></span>三级左右职位树</td><td><span class="dot3 p"></span>技能标签</td><td><span class="dot3 p"></span>有，不开放</td><td><span class="dot3 y"></span></td><td><span class="dot3 y"></span></td><td><span class="dot3 n"></span>不开放</td><td>平台自用匹配</td></tr>
-      <tr class="self"><td>Open Job Ontology<small>本项目</small></td><td><span class="dot3 p"></span>不自建，以 ESCO URI 为主键 + O*NET crosswalk</td><td><span class="dot3 p"></span>ESCO 为主 + ext: 自建 47 节点</td><td><span class="dot3 y"></span>143 Role：层级 IC/M/C、title 变体、隐性要求、薪酬带宽字段</td><td><span class="dot3 y"></span>7 个行业，含 ESCO 空白的 Web3 / 量化</td><td><span class="dot3 y"></span>中文主标签</td><td><span class="dot3 y"></span>CC BY 4.0；L4 数据私有、字段开源</td><td>公开体系之上的"中高端岗位层"</td></tr>
+      <tr class="self"><td>Open Job Ontology<small>本项目</small></td><td><span class="dot3 p"></span>不自建，以 ESCO URI 为主键 + O*NET crosswalk</td><td><span class="dot3 p"></span>ESCO 为主 + ext: 自建 <span id="n-ext-pos"></span> 节点</td><td><span class="dot3 y"></span><span id="n-roles-pos"></span> Role：层级 IC/M/C、title 变体、隐性要求、薪酬带宽字段</td><td><span class="dot3 y"></span>7 个行业，含 ESCO 空白的 Web3 / 量化</td><td><span class="dot3 y"></span>中文主标签</td><td><span class="dot3 y"></span>CC BY 4.0；L4 数据私有、字段开源</td><td>公开体系之上的"中高端岗位层"</td></tr>
     </tbody>
   </table></div>
   <div class="pos-notes">
@@ -303,6 +303,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   const esc = s => String(s||'').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   $('#ver').textContent = 'v' + D.version; $('#built').textContent = D.build_date; $('#built2').textContent = D.build_date;
   $('#n-roles').textContent = D.roles.length; $('#n-ext').textContent = D.ext_skills.length;
+  $('#n-roles-pos').textContent = D.roles.length; $('#n-ext-pos').textContent = D.ext_skills.length;
 
   // coverage cards
   const verdict = c => { const p = c.A / c.total; return p >= .6 ? '骨架基本可用，重点补行业专项技能' : p >= .35 ? '骨架需借邻近职业拼接，L4 大量自定义' : '公开体系接近空白，几乎全靠自建'; };

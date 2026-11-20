@@ -49,7 +49,7 @@
 | `R-WEB3-EX-016` | AML / 交易监控分析师<br><small>AML Analyst</small> | IC1–IC3 | AML Analyst; TM Analyst | 3411 (group) · legal and related associate professionals | 13-1041.00 · Compliance Officers | 可挂 | 链上溯源; 可疑交易报告 |
 | `R-WEB3-EX-017` | KYC 运营<br><small>KYC Operations</small> | IC1–M2 | KYC Ops; 身份核验 | 4312 (group) · statistical, finance and insurance clerks | 13-1041.00 | 可挂 | 多国证件; EDD; 制裁筛查 |
 | `R-WEB3-EX-018` | 合规负责人 / MLRO<br><small>Head of Compliance</small> | M2–C | Head of Compliance; MLRO; CCO | 2619.10 · regulatory affairs manager | 13-1041.00 | 可挂 | FATF Travel Rule; 多辖区牌照 |
-| `R-WEB3-EX-019` | 牌照与监管事务<br><small>Licensing & Regulatory Affairs</small> | IC3–M3 | Licensing Lead; Regulatory Affairs | 2619.10 | 13-1041.00 | 可挂 | VASP/MiCA/VATP/MSB |
+| `R-WEB3-EX-019` | 牌照与监管事务<br><small>Licensing & Regulatory Affairs</small> | IC3–M3 | Licensing Lead; Regulatory Affairs | 2619.10 | 13-1041.00 | 可挂 | MiCA CASP（过渡期 2026-07-01 结束）; 香港 VATP; MSB; 稳定币牌照 |
 | `R-WEB3-EX-020` | 法务<br><small>Legal Counsel</small> | IC2–C | Legal Counsel; GC | 2611 (group) · lawyers | 23-1011.00 | 可挂 | 代币证券属性; 跨境执法 |
 
 ### Product
@@ -73,7 +73,7 @@
 
 | role_id | Role | 层级 | title 变体 | ESCO 锚点 | O\*NET 锚点 | 覆盖 | 差异化技能（ext） |
 |---|---|---|---|---|---|---|---|
-| `R-WEB3-EX-028` | 资金 / Treasury<br><small>Treasury Manager</small> | IC3–M3 | Treasury Manager | 1211 (group) · finance managers | 11-3031.00 | 弱挂 | 储备金证明 PoR; 链上资金调度; 稳定币 |
+| `R-WEB3-EX-028` | 资金 / Treasury<br><small>Treasury Manager</small> | IC3–M3 | Treasury Manager | 1211 (group) · finance managers | 11-3031.00 | 弱挂 | 储备金证明 PoR; 链上资金调度; 稳定币储备与赎回 |
 | `R-WEB3-EX-029` | 财务负责人<br><small>CFO</small> | M3–C | CFO; VP Finance | 1211 (group) | 11-3031.00 | 可挂 | 加密资产会计; 审计; 多实体 |
 
 ## 需自建的技能节点（L3 ext）
@@ -88,10 +88,12 @@
 | `ext:web3/025` | 永续合约机制（资金费率 / 强平 / ADL）<br><small>Perpetual futures mechanics</small> | knowledge | financial products |
 | `ext:web3/026` | 链上分析与交易溯源<br><small>On-chain analytics & tracing</small> | specialized | AML |
 | `ext:web3/027` | FATF Travel Rule / VASP 合规<br><small>FATF Travel Rule & VASP compliance</small> | knowledge | regulatory compliance |
-| `ext:web3/028` | 多辖区加密牌照（MiCA / VATP / MPI / MSB）<br><small>Multi-jurisdiction crypto licensing</small> | knowledge | regulatory compliance |
+| `ext:web3/028` | 多辖区加密牌照（MiCA CASP / VATP / MPI / MSB）<br><small>Multi-jurisdiction crypto licensing</small> | knowledge | regulatory compliance |
 | `ext:web3/029` | 代币经济学与项目尽调<br><small>Tokenomics & project due diligence</small> | knowledge | financial analysis |
 | `ext:web3/030` | 储备金证明与链上资金管理<br><small>Proof of reserves & on-chain treasury</small> | specialized | treasury management |
 | `ext:web3/031` | 加密资产会计与审计<br><small>Crypto asset accounting</small> | knowledge | accounting |
 | `ext:web3/032` | DeFi 协议机制（AMM / 借贷 / 清算）<br><small>DeFi protocol mechanics</small> | specialized | financial products |
 | `ext:quant/036` | 市场微观结构与订单流<br><small>Market microstructure</small> | knowledge | financial markets |
 | `ext:quant/038` | 低延迟系统（内核旁路 / FPGA）<br><small>Low-latency systems</small> | specialized | software optimisation |
+| `ext:web3/051` | 稳定币发行合规（GENIUS Act / 香港《稳定币条例》/ MiCA EMT）<br><small>Stablecoin issuance compliance</small> | knowledge | regulatory compliance |
+| `ext:web3/052` | 稳定币储备管理与赎回运营<br><small>Stablecoin reserve & redemption operations</small> | specialized | treasury management |

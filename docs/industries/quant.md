@@ -48,7 +48,7 @@
 |---|---|---|---|---|---|---|---|
 | `R-QUANT-011` | 风控（组合风险 / 模型验证）<br><small>Risk Manager</small> | IC2–M3 | Risk Manager; 模型验证 | 2413 (group) | 13-2054.00 · Financial Risk Specialists | 可挂 | VaR; 压力测试; 模型验证 |
 | `R-QUANT-012` | 中后台运营（清算 / 估值）<br><small>Middle & Back Office</small> | IC1–M2 | Operations; 清算交收; 估值 | 4312 (group) · finance clerks | 43-4011.00 · Brokerage Clerks | 可挂 | PB 对账; 估值; 交收 |
-| `R-QUANT-013` | 合规 / 法务<br><small>Compliance & Legal</small> | IC2–M3 | Compliance Officer; 法务 | 2619.10 · regulatory affairs manager | 13-1041.00 | 可挂 | 私募备案; 交易合规; 信息隔离 |
+| `R-QUANT-013` | 合规 / 法务<br><small>Compliance & Legal</small> | IC2–M3 | Compliance Officer; 法务 | 2619.10 · regulatory affairs manager | 13-1041.00 | 可挂 | 私募备案; 程序化交易报告; 交易合规; 信息隔离 |
 
 ### Business
 
@@ -76,3 +76,4 @@
 | `ext:quant/041` | 私募基金备案与交易合规<br><small>Private fund compliance</small> | knowledge | regulatory compliance |
 | `ext:invest/042` | 财务建模与估值<br><small>Financial modelling & valuation</small> | specialized | financial analysis |
 | `ext:invest/045` | LP 募资与基金条款<br><small>LP fundraising & fund terms</small> | knowledge | investment |
+| `ext:quant/054` | 程序化交易报告与高频交易合规（沪深北实施细则）<br><small>Programmatic trading reporting & HFT compliance (CN)</small> | knowledge | regulatory compliance |

@@ -64,3 +64,4 @@
 | `ext:invest/045` | LP 募资与基金条款<br><small>LP fundraising & fund terms</small> | knowledge | investment |
 | `ext:invest/046` | 投后价值创造<br><small>Portfolio value creation</small> | specialized | business management |
 | `ext:invest/047` | 退出路径（IPO / 并购 / S 交易）<br><small>Exit strategies</small> | knowledge | corporate finance |
+| `ext:web3/053` | RWA 代币化结构设计<br><small>RWA tokenization structuring</small> | specialized | financial products |

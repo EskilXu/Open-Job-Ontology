@@ -9,8 +9,8 @@ import csv, json, os, io
 from collections import OrderedDict, defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VERSION = "0.2.2"
-BUILD_DATE = "2026-09-08"
+VERSION = "0.3.0"
+BUILD_DATE = "2026-11-20"
 
 # ---------------------------------------------------------------- levels
 LEVELS = [
@@ -57,7 +57,7 @@ I="AI-LLM"
 add(I,"Research","预训练研究员","Pretraining Research Scientist","IC2","IC5","Research Scientist (Pretraining); 预训练算法研究员","2511.10 · ICT intelligent systems designer","15-1221.00 · Computer and Information Research Scientists","W","分布式训练; 数据配比; scaling law")
 add(I,"Research","后训练 / RLHF 研究员","Post-training Research Scientist","IC2","IC5","Post-training RS; 对齐算法工程师","2511.10 · ICT intelligent systems designer","15-1221.00","W","RLHF/DPO/GRPO; 奖励建模; 偏好数据")
 add(I,"Research","多模态研究员","Multimodal Research Scientist","IC2","IC5","Multimodal RS; 视觉语言模型研究员","2511.10","15-1221.00","W","扩散模型; 跨模态对齐")
-add(I,"Research","评测 / Benchmark 研究员","Evaluation Researcher","IC2","IC4","Eval Lead; 模型评测负责人","2511.3 · data scientist","15-2051.00 · Data Scientists","W","评测集设计; 污染检测")
+add(I,"Research","评测 / Benchmark 研究员","Evaluation Researcher","IC2","IC4","Eval Lead; 模型评测负责人; Evals Engineer; AI 评测工程师","2511.3 · data scientist","15-2051.00 · Data Scientists","W","评测集设计; 污染检测")
 add(I,"Research","研究工程师","Research Engineer","IC1","IC4","Research Engineer; 算法工程师","2511.10","15-1252.00 · Software Developers","A","训练框架; 实验平台")
 add(I,"Research","研究负责人","Head of Research","M2","M4","Head of Research; 研究院院长","1223.2 · research and development manager","11-9121.00 · Natural Sciences Managers","A","研究方向判断; 发表记录")
 add(I,"Engineering","训练基建工程师","Training Infrastructure Engineer","IC2","IC5","Training Infra; 分布式训练工程师","2522 (group) · systems administrators","15-1244.00 · Network and Computer Systems Administrators","W","万卡集群; 通信优化; 容错")
@@ -65,17 +65,20 @@ add(I,"Engineering","推理优化工程师","Inference Engineer","IC2","IC5","In
 add(I,"Engineering","预训练数据工程师","Pretraining Data Engineer","IC2","IC4","Data Engineer; 数据管线","2511.3 · data scientist (alt: data engineer)","15-2051.00","A","去重; 质量过滤; 多语种")
 add(I,"Engineering","数据标注运营","Data Annotation Operations","IC1","M2","Data Ops; 标注体系负责人","—","—","X","标注规范; 众包管理; 质量审核")
 add(I,"Engineering","AI 平台 / MLOps 工程师","ML Platform Engineer","IC2","IC4","ML Platform; MLOps","2511.10","15-2051.00","W","实验追踪; 模型注册; CI/CD")
-add(I,"Engineering","应用工程师（Agent / RAG）","AI Application Engineer","IC1","IC4","AI Application Eng; Agent 工程师","2529.8 · knowledge engineer","15-1252.00","A","检索; 工具调用; 评测闭环")
+add(I,"Engineering","应用工程师（Agent / RAG）","AI Application Engineer","IC1","IC4","AI Application Eng; AI Agent Engineer; Agent 工程师; 智能体开发员（人社部第八批新工种，2026-09）","2529.8 · knowledge engineer","15-1252.00","A","检索; 工具调用; 多智能体编排; 评测闭环")
 add(I,"Engineering","SRE / GPU 集群运维","SRE (GPU Cluster)","IC2","IC4","SRE; 集群运维","2522 (group)","15-1244.00","W","K8s; GPU 调度; 成本控制")
 add(I,"Engineering","工程负责人","Head of Engineering","M2","M4","Head of Engineering; VP Eng","1330 (group)","11-3021.00 · Computer and Information Systems Managers","A","训推一体架构; 算力预算")
 add(I,"Product","模型产品经理","Model Product Manager","IC2","M3","Model PM; API 产品负责人","1330.6 · ICT product manager","11-2021.00 · Marketing Managers","A","能力 roadmap; 定价; 开发者体验")
 add(I,"Product","C 端 AI 产品经理","Consumer AI Product Manager","IC2","M3","Consumer PM","1223.1 · product manager","11-2021.00","A","增长; 留存; 多模态交互")
 add(I,"Product","开发者关系","Developer Relations","IC2","M2","DevRel; Developer Advocate","—","—","X","技术内容; 社区; SDK 反馈")
-add(I,"Go-to-Market","企业解决方案架构师","Solutions Architect","IC2","IC4","Solutions Architect; FDE","2434.3 · ICT presales engineer","15-1299.08 · Computer Systems Engineers/Architects","A","私有化部署; 微调交付")
+add(I,"Go-to-Market","企业解决方案架构师","Solutions Architect","IC2","IC4","Solutions Architect; 售前架构师","2434.3 · ICT presales engineer","15-1299.08 · Computer Systems Engineers/Architects","A","私有化部署; 微调交付")
 add(I,"Go-to-Market","企业销售","Enterprise Account Executive","IC2","M3","Enterprise AE; 大客户销售","2434 (group)","41-4011.00 · Sales Representatives, Technical and Scientific","A","算力/Token 计费模式")
 add(I,"Safety & Policy","AI 安全 / 红队","AI Safety & Red Team","IC2","IC4","Red Team; Safety Researcher","2529 (group) · database and network professionals n.e.c. (ESCO 将 ICT 安全类职业置于此组)","15-1299.05 · Information Security Engineers","W","越狱测试; 有害内容评测")
-add(I,"Safety & Policy","政策与合规","AI Policy & Compliance","IC3","M3","Policy Lead; AI 合规","2619.10 · regulatory affairs manager","13-1041.00 · Compliance Officers","A","生成式 AI 备案; 数据出境; EU AI Act")
+add(I,"Safety & Policy","政策与合规","AI Policy & Compliance","IC3","M3","Policy Lead; AI 合规","2619.10 · regulatory affairs manager","13-1041.00 · Compliance Officers","A","生成式 AI 备案; AI 生成内容标识; 数据出境; EU AI Act（Omnibus 后时间表）")
 add(I,"Corporate","算力采购","Compute Procurement","IC3","M2","Compute Procurement","3323 (group) · buyers","13-1023.00 · Purchasing Agents","A","GPU 供应链; 云合同谈判")
+# v0.3.0 additions (appended to keep role_id stable)
+add(I,"Research","具身智能 / VLA 研究员","Embodied AI Research Scientist","IC2","IC5","Embodied AI RS; Robot Foundation Model; 具身大模型算法","2511.10","15-1221.00","W","VLA 模型; 遥操作数据采集; sim2real")
+add(I,"Go-to-Market","前线部署工程师 FDE","Forward Deployed Engineer","IC2","IC5","Forward Deployed Engineer; Forward Deployed AI Engineer; Applied AI Engineer; Deployment Engineer; 驻场 AI 工程师","2512 (group)","15-1252.00","W","客户现场交付; 智能体落地; 业务流程改造")
 
 # ======== BIGDATA ========
 I="BIGDATA"
@@ -125,6 +128,8 @@ add(I,"Operations","收入运营 RevOps","Revenue Operations","IC2","M3","RevOps
 add(I,"Operations","FP&A / 财务","FP&A","IC2","M3","FP&A; 财务经理","2411 (group) · accountants","13-2051.00 · Financial and Investment Analysts","A","ARR/NRR; 单位经济")
 add(I,"Operations","HRBP","HR Business Partner","IC2","M3","HRBP","2423 (group) · personnel and careers professionals","13-1071.00 · Human Resources Specialists","A","")
 add(I,"Operations","法务 / 数据合规","Legal & Privacy","IC2","M3","Legal Counsel; DPO","2611 (group) · lawyers","23-1011.00 · Lawyers","A","SaaS 合同; DPA; 跨境数据")
+# v0.3.0 additions (appended to keep role_id stable)
+add(I,"Customer","AI 部署工程师（FDE）","Forward Deployed Engineer","IC2","IC4","FDE; AI Deployment Engineer; Applied AI Engineer","2512 (group)","15-1252.00","W","客户现场交付; 智能体落地; 集成与数据接入")
 
 # ======== WEB3-EX ========
 I="WEB3-EX"
@@ -146,7 +151,7 @@ add(I,"Risk & Compliance","清算 / 保险基金管理","Liquidation Risk","IC2"
 add(I,"Risk & Compliance","AML / 交易监控分析师","AML Analyst","IC1","IC3","AML Analyst; TM Analyst","3411 (group) · legal and related associate professionals","13-1041.00 · Compliance Officers","A","链上溯源; 可疑交易报告")
 add(I,"Risk & Compliance","KYC 运营","KYC Operations","IC1","M2","KYC Ops; 身份核验","4312 (group) · statistical, finance and insurance clerks","13-1041.00","A","多国证件; EDD; 制裁筛查")
 add(I,"Risk & Compliance","合规负责人 / MLRO","Head of Compliance","M2","C","Head of Compliance; MLRO; CCO","2619.10 · regulatory affairs manager","13-1041.00","A","FATF Travel Rule; 多辖区牌照")
-add(I,"Risk & Compliance","牌照与监管事务","Licensing & Regulatory Affairs","IC3","M3","Licensing Lead; Regulatory Affairs","2619.10","13-1041.00","A","VASP/MiCA/VATP/MSB")
+add(I,"Risk & Compliance","牌照与监管事务","Licensing & Regulatory Affairs","IC3","M3","Licensing Lead; Regulatory Affairs","2619.10","13-1041.00","A","MiCA CASP（过渡期 2026-07-01 结束）; 香港 VATP; MSB; 稳定币牌照")
 add(I,"Risk & Compliance","法务","Legal Counsel","IC2","C","Legal Counsel; GC","2611 (group) · lawyers","23-1011.00","A","代币证券属性; 跨境执法")
 add(I,"Product","合约 / 衍生品产品经理","Derivatives Product Manager","IC2","M3","Futures PM","1223.1 · product manager","11-2021.00","W","合约机制; 风险参数")
 add(I,"Product","现货 / 理财产品经理","Spot & Earn Product Manager","IC2","M3","Spot PM; Earn PM","1223.1 · product manager","11-2021.00","W","收益产品结构")
@@ -155,7 +160,7 @@ add(I,"Growth","上币 / Listing 负责人","Listing Manager","IC3","M3","Listin
 add(I,"Growth","机构业务 BD","Institutional BD","IC2","M3","Institutional BD; VIP","2431/1221 (group)","11-2022.00","A","机构接入; OTC; 大宗")
 add(I,"Growth","区域市场负责人","Country Manager","M2","M4","Country Manager; 区域负责人","1221 (group)","11-2022.00","W","本地牌照; 本地渠道")
 add(I,"Growth","社区 / KOL 运营","Community & KOL","IC1","M2","Community Lead; KOL Manager","2432 (group) · public relations professionals","27-3031.00 · Public Relations Specialists","W","Telegram/X; 多语言社区")
-add(I,"Finance","资金 / Treasury","Treasury Manager","IC3","M3","Treasury Manager","1211 (group) · finance managers","11-3031.00","W","储备金证明 PoR; 链上资金调度; 稳定币")
+add(I,"Finance","资金 / Treasury","Treasury Manager","IC3","M3","Treasury Manager","1211 (group) · finance managers","11-3031.00","W","储备金证明 PoR; 链上资金调度; 稳定币储备与赎回")
 add(I,"Finance","财务负责人","CFO","M3","C","CFO; VP Finance","1211 (group)","11-3031.00","A","加密资产会计; 审计; 多实体")
 
 # ======== WEB3-INFRA ========
@@ -179,6 +184,9 @@ add(I,"Ecosystem","社区 / 增长","Community & Growth","IC1","M2","Community; 
 add(I,"Ecosystem","研究分析师（链上 / 行业）","Research Analyst","IC1","IC4","Research Analyst; 链上数据分析","2413 (group) · financial analysts","13-2051.00","W","链上数据; 赛道研究")
 add(I,"Leadership","基金会 / 协议负责人","Foundation Lead","M3","C","Foundation Director; Protocol Lead","—","—","X","路线图; 资金; 生态治理")
 add(I,"Leadership","合规 / 法务","Compliance & Legal","IC3","C","GC; Compliance Lead","2619.10 · regulatory affairs manager","13-1041.00","A","代币发行合规; 多辖区")
+# v0.3.0 additions (appended to keep role_id stable)
+add(I,"Product","RWA 代币化产品经理","RWA Tokenization Product Manager","IC3","M3","RWA PM; Tokenization PM; 代币化产品负责人","1223.1 · product manager","—","W","资产上链结构; 托管与清结算; 证券合规")
+add(I,"Product","稳定币业务负责人","Stablecoin Business Lead","M2","C","Head of Stablecoin; Stablecoin GM; 稳定币发行负责人","1211 (group) · finance managers","11-3031.00 · Financial Managers","W","储备资产管理; 赎回运营; 发行牌照")
 
 # ======== QUANT ========
 I="QUANT"
@@ -194,7 +202,7 @@ add(I,"Technology","行情 / 另类数据工程师","Market Data Engineer","IC1"
 add(I,"Technology","交易系统运维 / SRE","Trading SRE","IC2","IC4","SRE; 交易运维","2522 (group)","15-1244.00","W","盘中稳定性; 灾备; 交易所连通")
 add(I,"Risk & Ops","风控（组合风险 / 模型验证）","Risk Manager","IC2","M3","Risk Manager; 模型验证","2413 (group)","13-2054.00 · Financial Risk Specialists","A","VaR; 压力测试; 模型验证")
 add(I,"Risk & Ops","中后台运营（清算 / 估值）","Middle & Back Office","IC1","M2","Operations; 清算交收; 估值","4312 (group) · finance clerks","43-4011.00 · Brokerage Clerks","A","PB 对账; 估值; 交收")
-add(I,"Risk & Ops","合规 / 法务","Compliance & Legal","IC2","M3","Compliance Officer; 法务","2619.10 · regulatory affairs manager","13-1041.00","A","私募备案; 交易合规; 信息隔离")
+add(I,"Risk & Ops","合规 / 法务","Compliance & Legal","IC2","M3","Compliance Officer; 法务","2619.10 · regulatory affairs manager","13-1041.00","A","私募备案; 程序化交易报告; 交易合规; 信息隔离")
 add(I,"Business","IR / 募资","Investor Relations","IC2","M3","IR; 募资; 渠道","2412.5 · investment adviser","13-2051.00","W","机构募资; 路演; 尽调应答")
 add(I,"Leadership","首席投资官 / 研究总监","CIO / Head of Research","M4","C","CIO; 研究总监","2412.6","11-3031.00","A","策略配置; 团队搭建")
 
@@ -226,7 +234,7 @@ EXT = [
  ("ext:ai","Prompt / Agent 工程","Prompt & agent engineering","specialized","AI-LLM;SAAS","—"),
  ("ext:ai","预训练数据治理","Pretraining data governance","specialized","AI-LLM","data quality"),
  ("ext:ai","AI 安全红队","AI red teaming","specialized","AI-LLM","ICT security testing"),
- ("ext:ai","生成式 AI 合规（中国备案 / EU AI Act）","Generative AI compliance","knowledge","AI-LLM;SAAS","regulatory compliance"),
+ ("ext:ai","生成式 AI 合规（中国备案 / 生成内容标识 / EU AI Act）","Generative AI compliance","knowledge","AI-LLM;SAAS","regulatory compliance"),
  ("ext:data","湖仓一体架构","Lakehouse architecture","specialized","BIGDATA","database design"),
  ("ext:data","流处理与状态管理","Stream processing","specialized","BIGDATA","software development"),
  ("ext:data","数据治理与元数据管理","Data governance & metadata","knowledge","BIGDATA;SAAS","information management"),
@@ -246,7 +254,7 @@ EXT = [
  ("ext:web3","永续合约机制（资金费率 / 强平 / ADL）","Perpetual futures mechanics","knowledge","WEB3-EX","financial products"),
  ("ext:web3","链上分析与交易溯源","On-chain analytics & tracing","specialized","WEB3-EX;WEB3-INFRA","AML"),
  ("ext:web3","FATF Travel Rule / VASP 合规","FATF Travel Rule & VASP compliance","knowledge","WEB3-EX","regulatory compliance"),
- ("ext:web3","多辖区加密牌照（MiCA / VATP / MPI / MSB）","Multi-jurisdiction crypto licensing","knowledge","WEB3-EX;WEB3-INFRA","regulatory compliance"),
+ ("ext:web3","多辖区加密牌照（MiCA CASP / VATP / MPI / MSB）","Multi-jurisdiction crypto licensing","knowledge","WEB3-EX;WEB3-INFRA","regulatory compliance"),
  ("ext:web3","代币经济学与项目尽调","Tokenomics & project due diligence","knowledge","WEB3-EX;WEB3-INFRA;INVEST","financial analysis"),
  ("ext:web3","储备金证明与链上资金管理","Proof of reserves & on-chain treasury","specialized","WEB3-EX","treasury management"),
  ("ext:web3","加密资产会计与审计","Crypto asset accounting","knowledge","WEB3-EX;INVEST","accounting"),
@@ -266,6 +274,14 @@ EXT = [
  ("ext:invest","LP 募资与基金条款","LP fundraising & fund terms","knowledge","INVEST;QUANT","investment"),
  ("ext:invest","投后价值创造","Portfolio value creation","specialized","INVEST","business management"),
  ("ext:invest","退出路径（IPO / 并购 / S 交易）","Exit strategies","knowledge","INVEST","corporate finance"),
+ # v0.3.0 additions (appended to keep skill_id stable)
+ ("ext:ai","多智能体编排与工具调用","Multi-agent orchestration & tool use","specialized","AI-LLM;SAAS","software development"),
+ ("ext:ai","客户现场 AI 交付（FDE）","Forward-deployed AI delivery","specialized","AI-LLM;SAAS","ICT consulting"),
+ ("ext:ai","具身智能 VLA 与遥操作数据","Embodied AI: VLA models & teleoperation data","specialized","AI-LLM","robotics"),
+ ("ext:web3","稳定币发行合规（GENIUS Act / 香港《稳定币条例》/ MiCA EMT）","Stablecoin issuance compliance","knowledge","WEB3-INFRA;WEB3-EX","regulatory compliance"),
+ ("ext:web3","稳定币储备管理与赎回运营","Stablecoin reserve & redemption operations","specialized","WEB3-INFRA;WEB3-EX","treasury management"),
+ ("ext:web3","RWA 代币化结构设计","RWA tokenization structuring","specialized","WEB3-INFRA;INVEST","financial products"),
+ ("ext:quant","程序化交易报告与高频交易合规（沪深北实施细则）","Programmatic trading reporting & HFT compliance (CN)","knowledge","QUANT","regulatory compliance"),
 ]
 
 # ---------------------------------------------------------------- verified anchors (audit log)
@@ -303,6 +319,16 @@ VERIFIED = [
  ("O*NET","11-3031.03","Investment Fund Managers","onetonline.org summary page, 2026-09-08 (review r2)"),
  ("O*NET","15-2051.01","Business Intelligence Analysts","onetonline.org summary page, 2026-09-08 (review r2)"),
  ("O*NET","—","current production release is 31.0 (August 2026); 30.3 was May 2026","onetcenter.org/db_releases.html, 2026-09-08 (review r2)"),
+ ("O*NET","—","re-check: 31.0 (August 2026) still the current production release; prior cadence 30.1 Dec 2025, 30.2 Feb 2026","onetcenter.org/db_releases.html, 2026-11-20 (v0.3.0)"),
+ ("ESCO","—","re-check: current version v1.2.1 (last update 2025-12-10); no newer version announced","esco.ec.europa.eu escos-continuous-improvement, 2026-11-20 (v0.3.0)"),
+ ("国家职业分类大典","—","第八批新职业 2026-09-09：11 个新职业 + 23 个新工种（含智能体开发员、具身智能机器人应用技术员）；2019 年以来累计 121 个新职业，数字职业累计 113 个","新华社 2026-09-09，经新浪科技 / 教育在线转载, 2026-11-20 (v0.3.0)"),
+ ("监管","EU AI Act","Digital Omnibus：Annex III 高风险义务推迟至 2027-12-02，Annex I 推迟至 2028-08-02；第 50 条透明度义务仍为 2026-08-02","Taylor Wessing / CMS 律所解读, 2026-11-20 (v0.3.0)"),
+ ("监管","MiCA","CASP 过渡期 2026-07-01 结束，此后仅获授权 CASP 可在 EU/EEA 展业","CSSF 公告 2026-07 / ESMA 2026-04-17 声明, 2026-11-20 (v0.3.0)"),
+ ("监管","GENIUS Act","美国支付稳定币法生效日 2027-01-18；OCC 实施细则 2026-10-21 定稿","OCC Bulletin 2026-3 / 2026-50 及律所解读, 2026-11-20 (v0.3.0)"),
+ ("监管","香港稳定币条例","首批稳定币发行人牌照 2026-04-10 发出（汇丰、碇点金融）；36 家申请","香港金管局公告，经财联社 / 中国基金报报道, 2026-11-20 (v0.3.0)"),
+ ("监管","CLARITY Act","美国加密市场结构法案 2026-09-15 参议院程序性投票 49:50 未通过，截至 2026-11 仍非法律","FinTech Weekly / TokenPost, 2026-11-20 (v0.3.0)"),
+ ("监管","程序化交易实施细则","沪深北交易所细则 2025-07-07 施行；单账户每秒申报撤单 ≥300 笔或单日 ≥2 万笔认定为高频交易；北向投资者报告指引 2026-01-12 施行","澎湃新闻 / 界面新闻, 2026-11-20 (v0.3.0)"),
+ ("市场","FDE","含 forward-deployed engineer 的在招岗位 2022–2023 年约 300 个，2026 年初超 5,000 个","LinkUp 招聘数据, 2026-11-20 (v0.3.0)"),
 ]
 
 # ================================================================ build

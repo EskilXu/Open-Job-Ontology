@@ -1,7 +1,7 @@
 {
  "name": "Open Job Ontology",
- "version": "0.2.2",
- "build_date": "2026-09-08",
+ "version": "0.3.0",
+ "build_date": "2026-11-20",
  "license": "CC BY 4.0",
  "upstream": {
   "esco": "v1.2.1",
@@ -94,9 +94,9 @@
    "nace": "J62/J63",
    "gbt": "I65",
    "group": "AI · 数据 · 软件",
-   "total": 22,
+   "total": 24,
    "A": 11,
-   "W": 9,
+   "W": 11,
    "X": 2
   },
   {
@@ -118,9 +118,9 @@
    "nace": "J62",
    "gbt": "I65",
    "group": "AI · 数据 · 软件",
-   "total": 28,
+   "total": 29,
    "A": 22,
-   "W": 3,
+   "W": 4,
    "X": 3
   },
   {
@@ -142,9 +142,9 @@
    "nace": "J62",
    "gbt": "I65",
    "group": "Web3 · 金融 · 投资",
-   "total": 19,
+   "total": 21,
    "A": 1,
-   "W": 11,
+   "W": 13,
    "X": 7
   },
   {
@@ -231,7 +231,7 @@
    "name_en": "Evaluation Researcher",
    "level_min": "IC2",
    "level_max": "IC4",
-   "title_variants": "Eval Lead; 模型评测负责人",
+   "title_variants": "Eval Lead; 模型评测负责人; Evals Engineer; AI 评测工程师",
    "esco": "2511.3 · data scientist",
    "onet": "15-2051.00 · Data Scientists",
    "coverage": "W",
@@ -367,11 +367,11 @@
    "name_en": "AI Application Engineer",
    "level_min": "IC1",
    "level_max": "IC4",
-   "title_variants": "AI Application Eng; Agent 工程师",
+   "title_variants": "AI Application Eng; AI Agent Engineer; Agent 工程师; 智能体开发员（人社部第八批新工种，2026-09）",
    "esco": "2529.8 · knowledge engineer",
    "onet": "15-1252.00",
    "coverage": "A",
-   "ext_skills": "检索; 工具调用; 评测闭环",
+   "ext_skills": "检索; 工具调用; 多智能体编排; 评测闭环",
    "role_id": "R-AI-LLM-012",
    "coverage_zh": "可挂",
    "coverage_en": "anchored",
@@ -469,7 +469,7 @@
    "name_en": "Solutions Architect",
    "level_min": "IC2",
    "level_max": "IC4",
-   "title_variants": "Solutions Architect; FDE",
+   "title_variants": "Solutions Architect; 售前架构师",
    "esco": "2434.3 · ICT presales engineer",
    "onet": "15-1299.08 · Computer Systems Engineers/Architects",
    "coverage": "A",
@@ -524,7 +524,7 @@
    "esco": "2619.10 · regulatory affairs manager",
    "onet": "13-1041.00 · Compliance Officers",
    "coverage": "A",
-   "ext_skills": "生成式 AI 备案; 数据出境; EU AI Act",
+   "ext_skills": "生成式 AI 备案; AI 生成内容标识; 数据出境; EU AI Act（Omnibus 后时间表）",
    "role_id": "R-AI-LLM-021",
    "coverage_zh": "可挂",
    "coverage_en": "anchored",
@@ -545,6 +545,40 @@
    "role_id": "R-AI-LLM-022",
    "coverage_zh": "可挂",
    "coverage_en": "anchored",
+   "industry_zh": "AI 大模型公司"
+  },
+  {
+   "industry": "AI-LLM",
+   "function": "Research",
+   "name_zh": "具身智能 / VLA 研究员",
+   "name_en": "Embodied AI Research Scientist",
+   "level_min": "IC2",
+   "level_max": "IC5",
+   "title_variants": "Embodied AI RS; Robot Foundation Model; 具身大模型算法",
+   "esco": "2511.10",
+   "onet": "15-1221.00",
+   "coverage": "W",
+   "ext_skills": "VLA 模型; 遥操作数据采集; sim2real",
+   "role_id": "R-AI-LLM-023",
+   "coverage_zh": "弱挂",
+   "coverage_en": "weak",
+   "industry_zh": "AI 大模型公司"
+  },
+  {
+   "industry": "AI-LLM",
+   "function": "Go-to-Market",
+   "name_zh": "前线部署工程师 FDE",
+   "name_en": "Forward Deployed Engineer",
+   "level_min": "IC2",
+   "level_max": "IC5",
+   "title_variants": "Forward Deployed Engineer; Forward Deployed AI Engineer; Applied AI Engineer; Deployment Engineer; 驻场 AI 工程师",
+   "esco": "2512 (group)",
+   "onet": "15-1252.00",
+   "coverage": "W",
+   "ext_skills": "客户现场交付; 智能体落地; 业务流程改造",
+   "role_id": "R-AI-LLM-024",
+   "coverage_zh": "弱挂",
+   "coverage_en": "weak",
    "industry_zh": "AI 大模型公司"
   },
   {
@@ -1279,6 +1313,23 @@
    "industry_zh": "软件服务 SaaS 公司"
   },
   {
+   "industry": "SAAS",
+   "function": "Customer",
+   "name_zh": "AI 部署工程师（FDE）",
+   "name_en": "Forward Deployed Engineer",
+   "level_min": "IC2",
+   "level_max": "IC4",
+   "title_variants": "FDE; AI Deployment Engineer; Applied AI Engineer",
+   "esco": "2512 (group)",
+   "onet": "15-1252.00",
+   "coverage": "W",
+   "ext_skills": "客户现场交付; 智能体落地; 集成与数据接入",
+   "role_id": "R-SAAS-029",
+   "coverage_zh": "弱挂",
+   "coverage_en": "weak",
+   "industry_zh": "软件服务 SaaS 公司"
+  },
+  {
    "industry": "WEB3-EX",
    "function": "Trading & Markets",
    "name_zh": "做市策略研究员",
@@ -1595,7 +1646,7 @@
    "esco": "2619.10",
    "onet": "13-1041.00",
    "coverage": "A",
-   "ext_skills": "VASP/MiCA/VATP/MSB",
+   "ext_skills": "MiCA CASP（过渡期 2026-07-01 结束）; 香港 VATP; MSB; 稳定币牌照",
    "role_id": "R-WEB3-EX-019",
    "coverage_zh": "可挂",
    "coverage_en": "anchored",
@@ -1748,7 +1799,7 @@
    "esco": "1211 (group) · finance managers",
    "onet": "11-3031.00",
    "coverage": "W",
-   "ext_skills": "储备金证明 PoR; 链上资金调度; 稳定币",
+   "ext_skills": "储备金证明 PoR; 链上资金调度; 稳定币储备与赎回",
    "role_id": "R-WEB3-EX-028",
    "coverage_zh": "弱挂",
    "coverage_en": "weak",
@@ -2095,6 +2146,40 @@
    "industry_zh": "Web3 基础设施 / 协议"
   },
   {
+   "industry": "WEB3-INFRA",
+   "function": "Product",
+   "name_zh": "RWA 代币化产品经理",
+   "name_en": "RWA Tokenization Product Manager",
+   "level_min": "IC3",
+   "level_max": "M3",
+   "title_variants": "RWA PM; Tokenization PM; 代币化产品负责人",
+   "esco": "1223.1 · product manager",
+   "onet": "—",
+   "coverage": "W",
+   "ext_skills": "资产上链结构; 托管与清结算; 证券合规",
+   "role_id": "R-WEB3-INFRA-020",
+   "coverage_zh": "弱挂",
+   "coverage_en": "weak",
+   "industry_zh": "Web3 基础设施 / 协议"
+  },
+  {
+   "industry": "WEB3-INFRA",
+   "function": "Product",
+   "name_zh": "稳定币业务负责人",
+   "name_en": "Stablecoin Business Lead",
+   "level_min": "M2",
+   "level_max": "C",
+   "title_variants": "Head of Stablecoin; Stablecoin GM; 稳定币发行负责人",
+   "esco": "1211 (group) · finance managers",
+   "onet": "11-3031.00 · Financial Managers",
+   "coverage": "W",
+   "ext_skills": "储备资产管理; 赎回运营; 发行牌照",
+   "role_id": "R-WEB3-INFRA-021",
+   "coverage_zh": "弱挂",
+   "coverage_en": "weak",
+   "industry_zh": "Web3 基础设施 / 协议"
+  },
+  {
    "industry": "QUANT",
    "function": "Research",
    "name_zh": "量化研究员（Alpha / 中低频）",
@@ -2309,7 +2394,7 @@
    "esco": "2619.10 · regulatory affairs manager",
    "onet": "13-1041.00",
    "coverage": "A",
-   "ext_skills": "私募备案; 交易合规; 信息隔离",
+   "ext_skills": "私募备案; 程序化交易报告; 交易合规; 信息隔离",
    "role_id": "R-QUANT-013",
    "coverage_zh": "可挂",
    "coverage_en": "anchored",
@@ -2672,7 +2757,7 @@
   {
    "skill_id": "ext:ai/008",
    "namespace": "ext:ai",
-   "skill_zh": "生成式 AI 合规（中国备案 / EU AI Act）",
+   "skill_zh": "生成式 AI 合规（中国备案 / 生成内容标识 / EU AI Act）",
    "skill_en": "Generative AI compliance",
    "skill_type": "knowledge",
    "industries": "AI-LLM;SAAS",
@@ -2852,7 +2937,7 @@
   {
    "skill_id": "ext:web3/028",
    "namespace": "ext:web3",
-   "skill_zh": "多辖区加密牌照（MiCA / VATP / MPI / MSB）",
+   "skill_zh": "多辖区加密牌照（MiCA CASP / VATP / MPI / MSB）",
    "skill_en": "Multi-jurisdiction crypto licensing",
    "skill_type": "knowledge",
    "industries": "WEB3-EX;WEB3-INFRA",
@@ -3028,6 +3113,69 @@
    "skill_type": "knowledge",
    "industries": "INVEST",
    "parent_hint": "corporate finance"
+  },
+  {
+   "skill_id": "ext:ai/048",
+   "namespace": "ext:ai",
+   "skill_zh": "多智能体编排与工具调用",
+   "skill_en": "Multi-agent orchestration & tool use",
+   "skill_type": "specialized",
+   "industries": "AI-LLM;SAAS",
+   "parent_hint": "software development"
+  },
+  {
+   "skill_id": "ext:ai/049",
+   "namespace": "ext:ai",
+   "skill_zh": "客户现场 AI 交付（FDE）",
+   "skill_en": "Forward-deployed AI delivery",
+   "skill_type": "specialized",
+   "industries": "AI-LLM;SAAS",
+   "parent_hint": "ICT consulting"
+  },
+  {
+   "skill_id": "ext:ai/050",
+   "namespace": "ext:ai",
+   "skill_zh": "具身智能 VLA 与遥操作数据",
+   "skill_en": "Embodied AI: VLA models & teleoperation data",
+   "skill_type": "specialized",
+   "industries": "AI-LLM",
+   "parent_hint": "robotics"
+  },
+  {
+   "skill_id": "ext:web3/051",
+   "namespace": "ext:web3",
+   "skill_zh": "稳定币发行合规（GENIUS Act / 香港《稳定币条例》/ MiCA EMT）",
+   "skill_en": "Stablecoin issuance compliance",
+   "skill_type": "knowledge",
+   "industries": "WEB3-INFRA;WEB3-EX",
+   "parent_hint": "regulatory compliance"
+  },
+  {
+   "skill_id": "ext:web3/052",
+   "namespace": "ext:web3",
+   "skill_zh": "稳定币储备管理与赎回运营",
+   "skill_en": "Stablecoin reserve & redemption operations",
+   "skill_type": "specialized",
+   "industries": "WEB3-INFRA;WEB3-EX",
+   "parent_hint": "treasury management"
+  },
+  {
+   "skill_id": "ext:web3/053",
+   "namespace": "ext:web3",
+   "skill_zh": "RWA 代币化结构设计",
+   "skill_en": "RWA tokenization structuring",
+   "skill_type": "specialized",
+   "industries": "WEB3-INFRA;INVEST",
+   "parent_hint": "financial products"
+  },
+  {
+   "skill_id": "ext:quant/054",
+   "namespace": "ext:quant",
+   "skill_zh": "程序化交易报告与高频交易合规（沪深北实施细则）",
+   "skill_en": "Programmatic trading reporting & HFT compliance (CN)",
+   "skill_type": "knowledge",
+   "industries": "QUANT",
+   "parent_hint": "regulatory compliance"
   }
  ],
  "verified_anchors": [
@@ -3228,6 +3376,66 @@
    "code": "—",
    "label": "current production release is 31.0 (August 2026); 30.3 was May 2026",
    "evidence": "onetcenter.org/db_releases.html, 2026-09-08 (review r2)"
+  },
+  {
+   "source": "O*NET",
+   "code": "—",
+   "label": "re-check: 31.0 (August 2026) still the current production release; prior cadence 30.1 Dec 2025, 30.2 Feb 2026",
+   "evidence": "onetcenter.org/db_releases.html, 2026-11-20 (v0.3.0)"
+  },
+  {
+   "source": "ESCO",
+   "code": "—",
+   "label": "re-check: current version v1.2.1 (last update 2025-12-10); no newer version announced",
+   "evidence": "esco.ec.europa.eu escos-continuous-improvement, 2026-11-20 (v0.3.0)"
+  },
+  {
+   "source": "国家职业分类大典",
+   "code": "—",
+   "label": "第八批新职业 2026-09-09：11 个新职业 + 23 个新工种（含智能体开发员、具身智能机器人应用技术员）；2019 年以来累计 121 个新职业，数字职业累计 113 个",
+   "evidence": "新华社 2026-09-09，经新浪科技 / 教育在线转载, 2026-11-20 (v0.3.0)"
+  },
+  {
+   "source": "监管",
+   "code": "EU AI Act",
+   "label": "Digital Omnibus：Annex III 高风险义务推迟至 2027-12-02，Annex I 推迟至 2028-08-02；第 50 条透明度义务仍为 2026-08-02",
+   "evidence": "Taylor Wessing / CMS 律所解读, 2026-11-20 (v0.3.0)"
+  },
+  {
+   "source": "监管",
+   "code": "MiCA",
+   "label": "CASP 过渡期 2026-07-01 结束，此后仅获授权 CASP 可在 EU/EEA 展业",
+   "evidence": "CSSF 公告 2026-07 / ESMA 2026-04-17 声明, 2026-11-20 (v0.3.0)"
+  },
+  {
+   "source": "监管",
+   "code": "GENIUS Act",
+   "label": "美国支付稳定币法生效日 2027-01-18；OCC 实施细则 2026-10-21 定稿",
+   "evidence": "OCC Bulletin 2026-3 / 2026-50 及律所解读, 2026-11-20 (v0.3.0)"
+  },
+  {
+   "source": "监管",
+   "code": "香港稳定币条例",
+   "label": "首批稳定币发行人牌照 2026-04-10 发出（汇丰、碇点金融）；36 家申请",
+   "evidence": "香港金管局公告，经财联社 / 中国基金报报道, 2026-11-20 (v0.3.0)"
+  },
+  {
+   "source": "监管",
+   "code": "CLARITY Act",
+   "label": "美国加密市场结构法案 2026-09-15 参议院程序性投票 49:50 未通过，截至 2026-11 仍非法律",
+   "evidence": "FinTech Weekly / TokenPost, 2026-11-20 (v0.3.0)"
+  },
+  {
+   "source": "监管",
+   "code": "程序化交易实施细则",
+   "label": "沪深北交易所细则 2025-07-07 施行；单账户每秒申报撤单 ≥300 笔或单日 ≥2 万笔认定为高频交易；北向投资者报告指引 2026-01-12 施行",
+   "evidence": "澎湃新闻 / 界面新闻, 2026-11-20 (v0.3.0)"
+  },
+  {
+   "source": "市场",
+   "code": "FDE",
+   "label": "含 forward-deployed engineer 的在招岗位 2022–2023 年约 300 个，2026 年初超 5,000 个",
+   "evidence": "LinkUp 招聘数据, 2026-11-20 (v0.3.0)"
   }
  ]
 }

@@ -2,7 +2,7 @@
 
 > 行业代码 `WEB3-INFRA` · 行业组：Web3 · 金融 · 投资 · NACE J62 · GB/T 4754 I65
 >
-> Role 数 19：可挂 1 · 弱挂 11 · 自建 7
+> Role 数 21：可挂 1 · 弱挂 13 · 自建 7
 
 本文件由 `scripts/build.py` 生成，修改请改脚本中的数据，不要直接改本文件。
 
@@ -12,6 +12,7 @@
 - Engineering（9）
 - Ecosystem（5）
 - Leadership（2）
+- Product（2）
 
 ## Role 清单（L4）
 
@@ -54,6 +55,13 @@
 | `R-WEB3-INFRA-018` | 基金会 / 协议负责人<br><small>Foundation Lead</small> | M3–C | Foundation Director; Protocol Lead | — | — | 自建 | 路线图; 资金; 生态治理 |
 | `R-WEB3-INFRA-019` | 合规 / 法务<br><small>Compliance & Legal</small> | IC3–C | GC; Compliance Lead | 2619.10 · regulatory affairs manager | 13-1041.00 | 可挂 | 代币发行合规; 多辖区 |
 
+### Product
+
+| role_id | Role | 层级 | title 变体 | ESCO 锚点 | O\*NET 锚点 | 覆盖 | 差异化技能（ext） |
+|---|---|---|---|---|---|---|---|
+| `R-WEB3-INFRA-020` | RWA 代币化产品经理<br><small>RWA Tokenization Product Manager</small> | IC3–M3 | RWA PM; Tokenization PM; 代币化产品负责人 | 1223.1 · product manager | — | 弱挂 | 资产上链结构; 托管与清结算; 证券合规 |
+| `R-WEB3-INFRA-021` | 稳定币业务负责人<br><small>Stablecoin Business Lead</small> | M2–C | Head of Stablecoin; Stablecoin GM; 稳定币发行负责人 | 1211 (group) · finance managers | 11-3031.00 · Financial Managers | 弱挂 | 储备资产管理; 赎回运营; 发行牌照 |
+
 ## 需自建的技能节点（L3 ext）
 
 | skill_id | 技能 | 类型 | 可挂靠上位节点 |
@@ -65,8 +73,11 @@
 | `ext:web3/022` | 零知识证明系统<br><small>Zero-knowledge proof systems</small> | specialized | cryptography |
 | `ext:web3/023` | 共识机制与 P2P 网络<br><small>Consensus & P2P networking</small> | specialized | distributed systems |
 | `ext:web3/026` | 链上分析与交易溯源<br><small>On-chain analytics & tracing</small> | specialized | AML |
-| `ext:web3/028` | 多辖区加密牌照（MiCA / VATP / MPI / MSB）<br><small>Multi-jurisdiction crypto licensing</small> | knowledge | regulatory compliance |
+| `ext:web3/028` | 多辖区加密牌照（MiCA CASP / VATP / MPI / MSB）<br><small>Multi-jurisdiction crypto licensing</small> | knowledge | regulatory compliance |
 | `ext:web3/029` | 代币经济学与项目尽调<br><small>Tokenomics & project due diligence</small> | knowledge | financial analysis |
 | `ext:web3/032` | DeFi 协议机制（AMM / 借贷 / 清算）<br><small>DeFi protocol mechanics</small> | specialized | financial products |
 | `ext:web3/033` | 跨链与桥安全<br><small>Cross-chain & bridge security</small> | specialized | ICT security |
 | `ext:web3/034` | DAO 治理与金库管理<br><small>DAO governance & treasury</small> | knowledge | corporate governance |
+| `ext:web3/051` | 稳定币发行合规（GENIUS Act / 香港《稳定币条例》/ MiCA EMT）<br><small>Stablecoin issuance compliance</small> | knowledge | regulatory compliance |
+| `ext:web3/052` | 稳定币储备管理与赎回运营<br><small>Stablecoin reserve & redemption operations</small> | specialized | treasury management |
+| `ext:web3/053` | RWA 代币化结构设计<br><small>RWA tokenization structuring</small> | specialized | financial products |

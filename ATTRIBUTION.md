@@ -22,10 +22,10 @@ This project uses the **ESCO classification v1.2.1** of the European Commission,
 
 ## 国家职业分类大典（2022 年版）
 
-本仓库仅引用大典编码作为映射键，不复制其职业描述文本。大典由人力资源和社会保障部等发布。
+本仓库仅引用大典编码作为映射键，不复制其职业描述文本。大典由人力资源和社会保障部等发布。人社部等部门历批发布的新职业、新工种（截至第八批，2026-09-09）同样只引用名称。
 
 ## Open Job Ontology
 
 本仓库自身的内容（行业划分、Role 清单、ext: 技能节点、Schema、文档、页面）以 CC BY 4.0 发布。引用格式：
 
-> Open Job Ontology v0.2.2 (2026), licensed under CC BY 4.0. Built on O\*NET 31.0 Database (USDOL/ETA, CC BY 4.0) and ESCO v1.2.1 (European Commission, CC BY 4.0).
+> Open Job Ontology v0.3.0 (2026), licensed under CC BY 4.0. Built on O\*NET 31.0 Database (USDOL/ETA, CC BY 4.0) and ESCO v1.2.1 (European Commission, CC BY 4.0).

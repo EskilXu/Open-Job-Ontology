@@ -6,7 +6,7 @@ ext:ai/004,ext:ai,推理优化 / 量化,Inference optimisation & quantisation,sp
 ext:ai/005,ext:ai,Prompt / Agent 工程,Prompt & agent engineering,specialized,AI-LLM;SAAS,—
 ext:ai/006,ext:ai,预训练数据治理,Pretraining data governance,specialized,AI-LLM,data quality
 ext:ai/007,ext:ai,AI 安全红队,AI red teaming,specialized,AI-LLM,ICT security testing
-ext:ai/008,ext:ai,生成式 AI 合规（中国备案 / EU AI Act）,Generative AI compliance,knowledge,AI-LLM;SAAS,regulatory compliance
+ext:ai/008,ext:ai,生成式 AI 合规（中国备案 / 生成内容标识 / EU AI Act）,Generative AI compliance,knowledge,AI-LLM;SAAS,regulatory compliance
 ext:data/009,ext:data,湖仓一体架构,Lakehouse architecture,specialized,BIGDATA,database design
 ext:data/010,ext:data,流处理与状态管理,Stream processing,specialized,BIGDATA,software development
 ext:data/011,ext:data,数据治理与元数据管理,Data governance & metadata,knowledge,BIGDATA;SAAS,information management
@@ -26,7 +26,7 @@ ext:web3/024,ext:web3,撮合引擎与低延迟交易系统,Matching engine & low
 ext:web3/025,ext:web3,永续合约机制（资金费率 / 强平 / ADL）,Perpetual futures mechanics,knowledge,WEB3-EX,financial products
 ext:web3/026,ext:web3,链上分析与交易溯源,On-chain analytics & tracing,specialized,WEB3-EX;WEB3-INFRA,AML
 ext:web3/027,ext:web3,FATF Travel Rule / VASP 合规,FATF Travel Rule & VASP compliance,knowledge,WEB3-EX,regulatory compliance
-ext:web3/028,ext:web3,多辖区加密牌照（MiCA / VATP / MPI / MSB）,Multi-jurisdiction crypto licensing,knowledge,WEB3-EX;WEB3-INFRA,regulatory compliance
+ext:web3/028,ext:web3,多辖区加密牌照（MiCA CASP / VATP / MPI / MSB）,Multi-jurisdiction crypto licensing,knowledge,WEB3-EX;WEB3-INFRA,regulatory compliance
 ext:web3/029,ext:web3,代币经济学与项目尽调,Tokenomics & project due diligence,knowledge,WEB3-EX;WEB3-INFRA;INVEST,financial analysis
 ext:web3/030,ext:web3,储备金证明与链上资金管理,Proof of reserves & on-chain treasury,specialized,WEB3-EX,treasury management
 ext:web3/031,ext:web3,加密资产会计与审计,Crypto asset accounting,knowledge,WEB3-EX;INVEST,accounting
@@ -46,3 +46,10 @@ ext:invest/044,ext:invest,交易条款与法律文件（SPA / SHA / TS）,Deal t
 ext:invest/045,ext:invest,LP 募资与基金条款,LP fundraising & fund terms,knowledge,INVEST;QUANT,investment
 ext:invest/046,ext:invest,投后价值创造,Portfolio value creation,specialized,INVEST,business management
 ext:invest/047,ext:invest,退出路径（IPO / 并购 / S 交易）,Exit strategies,knowledge,INVEST,corporate finance
+ext:ai/048,ext:ai,多智能体编排与工具调用,Multi-agent orchestration & tool use,specialized,AI-LLM;SAAS,software development
+ext:ai/049,ext:ai,客户现场 AI 交付（FDE）,Forward-deployed AI delivery,specialized,AI-LLM;SAAS,ICT consulting
+ext:ai/050,ext:ai,具身智能 VLA 与遥操作数据,Embodied AI: VLA models & teleoperation data,specialized,AI-LLM,robotics
+ext:web3/051,ext:web3,稳定币发行合规（GENIUS Act / 香港《稳定币条例》/ MiCA EMT）,Stablecoin issuance compliance,knowledge,WEB3-INFRA;WEB3-EX,regulatory compliance
+ext:web3/052,ext:web3,稳定币储备管理与赎回运营,Stablecoin reserve & redemption operations,specialized,WEB3-INFRA;WEB3-EX,treasury management
+ext:web3/053,ext:web3,RWA 代币化结构设计,RWA tokenization structuring,specialized,WEB3-INFRA;INVEST,financial products
+ext:quant/054,ext:quant,程序化交易报告与高频交易合规（沪深北实施细则）,Programmatic trading reporting & HFT compliance (CN),knowledge,QUANT,regulatory compliance

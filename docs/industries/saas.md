@@ -2,7 +2,7 @@
 
 > 行业代码 `SAAS` · 行业组：AI · 数据 · 软件 · NACE J62 · GB/T 4754 I65
 >
-> Role 数 28：可挂 22 · 弱挂 3 · 自建 3
+> Role 数 29：可挂 22 · 弱挂 4 · 自建 3
 
 本文件由 `scripts/build.py` 生成，修改请改脚本中的数据，不要直接改本文件。
 
@@ -10,7 +10,7 @@
 
 - Engineering（10）
 - Product & Design（4）
-- Customer（3）
+- Customer（4）
 - Sales（5）
 - Marketing（2）
 - Operations（4）
@@ -48,6 +48,7 @@
 | `R-SAAS-015` | 客户成功经理<br><small>Customer Success Manager</small> | IC1–M3 | CSM; 客户成功 | — | — | 自建 | 续费; NRR; 健康度 |
 | `R-SAAS-016` | 实施 / 交付顾问<br><small>Implementation Consultant</small> | IC1–M2 | Implementation; 交付顾问 | 2511 (group) · systems analysts | 15-1211.00 · Computer Systems Analysts | 弱挂 | 上线交付; 配置; 培训 |
 | `R-SAAS-017` | 技术支持<br><small>Technical Support</small> | IC1–M2 | Support Engineer; 技术支持 | 3512 (group) · ICT user support technicians | 15-1232.00 · Computer User Support Specialists | 可挂 |  |
+| `R-SAAS-029` | AI 部署工程师（FDE）<br><small>Forward Deployed Engineer</small> | IC2–IC4 | FDE; AI Deployment Engineer; Applied AI Engineer | 2512 (group) | 15-1252.00 | 弱挂 | 客户现场交付; 智能体落地; 集成与数据接入 |
 
 ### Sales
 
@@ -80,10 +81,12 @@
 | skill_id | 技能 | 类型 | 可挂靠上位节点 |
 |---|---|---|---|
 | `ext:ai/005` | Prompt / Agent 工程<br><small>Prompt & agent engineering</small> | specialized | — |
-| `ext:ai/008` | 生成式 AI 合规（中国备案 / EU AI Act）<br><small>Generative AI compliance</small> | knowledge | regulatory compliance |
+| `ext:ai/008` | 生成式 AI 合规（中国备案 / 生成内容标识 / EU AI Act）<br><small>Generative AI compliance</small> | knowledge | regulatory compliance |
 | `ext:data/011` | 数据治理与元数据管理<br><small>Data governance & metadata</small> | knowledge | information management |
 | `ext:saas/013` | 多租户 SaaS 架构<br><small>Multi-tenant SaaS architecture</small> | specialized | software architecture |
 | `ext:saas/014` | 客户成功与续费管理<br><small>Customer success & renewal management</small> | specialized | customer relationship management |
 | `ext:saas/015` | 产品驱动增长 PLG<br><small>Product-led growth</small> | knowledge | marketing |
 | `ext:saas/016` | 收入运营 RevOps<br><small>Revenue operations</small> | specialized | sales management |
 | `ext:saas/017` | SOC 2 / ISO 27001 合规<br><small>SOC 2 / ISO 27001 compliance</small> | knowledge | ICT security standards |
+| `ext:ai/048` | 多智能体编排与工具调用<br><small>Multi-agent orchestration & tool use</small> | specialized | software development |
+| `ext:ai/049` | 客户现场 AI 交付（FDE）<br><small>Forward-deployed AI delivery</small> | specialized | ICT consulting |
